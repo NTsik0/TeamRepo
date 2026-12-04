@@ -98,5 +98,7 @@ Also asked on 4 Dec: Leo, log 13 ("კი დავიწყე ჯერჯე�
 >
 > ნიკოსაც გაუგზავნე ეს ლინკი, თუ შეგიძლია.
 
+("Hi, for a university project we made a site that gathers free courses with registration open right now. Take a look when you have time: https://team-repo-whfx.vercel.app. Please send this link to Niko too, if you can.")
+
 **Target before Lab 9:** 5 new people with a working link.
 
