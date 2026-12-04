@@ -33,12 +33,12 @@ Real people only: the 5 field-week testers plus everyone new, with the Team devi
 | Journey step (event name, pasted) | Count, real people only, 23 Nov to 4 Dec |
 |---|---|
 | `student_opens_course_list` | 18 people: 5 testers, 13 new |
-| `student_opens_course_card` | not read yet (NTS reads it in Activity before Lab 9) |
+| `student_opens_course_card` | 9 people: 4 testers (Leo, BeKa, Anushki, Gaga) and 5 new (`dc0a4e90`, `5010bd73`, `a9d7347e`, `ce900232`, `c8076348`). Two people reached a sign-up page with no card event (`d95ceee8` on 24 Nov, `7ef69825` on 4 Dec); they probably opened a direct sign-up link. |
 | `student_opens_signup_page` ★ | 7 people, 13 events: 3 testers (Leo, BeKa, Anushki) and 4 new (`d95ceee8`, `ce900232`, `7ef69825`, `c8076348`) |
 | `student_shares_course` | 2 people, 4 events, all on 23 Nov (BeKa 3, Anushki 1) |
 | Came back on a later day with no message from us | 3 testers, on 4 Dec |
 
-**Widest drop:** between opening the list and opening a sign-up page, for new people: 13 to 4. Among testers it was 5 to 3.
+**Widest drop:** between opening the list and opening a sign-up page, for new people: 13 to 4. Most of it comes before any card: 13 new people opened the list, 5 opened a card. Among testers it was 5 to 3.
 
 ## 4. Who is standing at the drop
 
@@ -77,7 +77,7 @@ Log every conversation in `01-discovery/interview-logs/`, starting from `11-...`
 
 ## 8. Who is next
 
-**Our field table as a funnel:** asked 5 · link delivered 5 · opened 5 · did the first step (course card): not read yet · reached the north star 3
+**Our field table as a funnel:** asked 5 · link delivered 5 · opened 5 · did the first step (course card) 4 · reached the north star 3
 
 | Next person (code name, role) | Channel, and our evidence for it | Sent by | Sent in the lab? |
 |---|---|---|---|
