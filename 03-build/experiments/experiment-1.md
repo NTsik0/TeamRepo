@@ -1,0 +1,34 @@
+# Experiment 1
+
+Written before the first day, then frozen. The commit that adds this file is the freeze: after it, only the run log and the result section change.
+
+**The drop this is about:** between opening the list and opening a sign-up page, for new visitors: 13 to 4, 23 Nov to 4 Dec.
+
+**Baseline, measured before any change:** 4 of 13 new people who opened the list reached a sign-up page between 23 Nov and 4 Dec. During that time the list held the same 3 courses (CS50x, EPAM Data Analytics & QE, EPAM Modern SAP Development); the last one was added on 20 Nov. Read in PostHog Activity (`student_opens_course_list` and `student_opens_signup_page`, internal filter on) and in `signup_clicks` (13 = 13; query in the readout, section 1).
+
+## The bet
+
+| Part | Ours |
+|---|---|
+| Hypothesis | New visitors leave without opening a sign-up page because none of the 3 courses that have been on the list since 20 Nov fits them. |
+| Change | On day 1, GTS adds the 2 free Caritas Georgia courses he found, by hand in Neon, after checking each one's registration form is open. For 7 days, GTS adds any other real course that opens, checked the same way. No code changes. |
+| Metric | Of the first 10 new people (not the 5 testers, not Team devices) whose first `student_opens_course_list` falls inside the 7 days: how many also have a `student_opens_signup_page` inside the 7 days. Read in PostHog Activity, internal filter on, and cross-checked in `signup_clicks`: `select count(distinct student_id) from signup_clicks where clicked_at >= '2026-12-05' and clicked_at < '2026-12-12' and student_id in (<the 10 ids>);` (Tbilisi midnight is 20:00 UTC the day before; use the same window in PostHog) |
+| Success threshold | 5 or more of the first 10 new visitors reach a sign-up page. |
+| Failure threshold | 2 or fewer of the first 10 (at or below the baseline of 4 of 13). |
+| Decision rule | Success: a weekly "add courses" story goes into every sprint, and the AI course drafter (`03-build/evals/`) is worth building. Failure: the hypothesis is not supported (this does not prove the courses play no part). NTS asks 2 of them, through whoever sent them the link, what they expected to find, and logs the answers. Fewer than 10 new visitors in 7 days: run 7 more days and claim nothing. 3 or 4 of 10: no claim; run 7 more days with whatever new courses open. |
+
+**Who runs it:** GTS adds the courses and keeps the run log; NTS reads the metric on day 7 · **Starts:** Sat 5 Dec 2026 · **Ends:** Fri 11 Dec 2026
+
+**What we will not change while it runs:** the app code, the course card, the list's wording, the share button. Messages to new people continue as planned in the readout (section 8), with the same text and no mention of the new courses. We will not post the link anywhere new, so the only change new visitors see is the courses.
+
+**What we already suspect:** on 4 Dec, 3 of 5 new people reached a sign-up page and CS50x took 4 of the 8 taps. So the old list does work for some visitors. If they came from one group that already wanted CS50x, the baseline is noisy, and 10 visitors may not be enough to tell.
+
+## Run log
+
+One line each day it runs: what happened, and any case that did not follow the plan.
+
+- [day 1]
+
+## Result (filled in when it ends, not before)
+
+Not yet.
