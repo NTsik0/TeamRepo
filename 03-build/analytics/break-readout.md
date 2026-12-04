@@ -87,6 +87,8 @@ Log every conversation in `01-discovery/interview-logs/`, starting from `11-...`
 | Nino-CS, 3rd-year CS student (log 03) | In person. She missed "Do IT" by a day (log 03). | NTS | Sent by NTS, Fri 4 Dec |
 | Giorgi, introduced by Nino-CS (log 03) | Through Nino-CS. Same evidence: friend-to-friend. | NTS, after Nino-CS | NTS asked Nino-CS to forward it, Fri 4 Dec |
 
-**The exact message we sent:** GTS adds his message to Gio-2 here, exactly as sent.
+**The exact message we sent (NTS to Temuri and Nino-CS, Fri 4 Dec):** "გამარჯობა, ჩვენი KIU-ს პროექტისთვის გავაკეთეთ უფასო კურსების სია, რომლებზეც რეგისტრაცია ახლა ღიაა. ამ კვირაში 7-მა ადამიანმა ამ სიიდან რეგისტრაციის გვერდი გახსნა. ხუთშაბათამდე ერთხელ გახსნი და მეტყვი, რა გაკლდა? https://team-repo-whfx.vercel.app" ("Hi, for our KIU project we made a list of free courses with registration open right now. This week 7 people opened a sign-up page from it. Could you open it once before Thursday and tell me what was missing?")
+
+**GTS to Gio-2:** GTS adds his message here, exactly as sent.
 
 **Target before Lab 9:** 5 new people with a working link.
