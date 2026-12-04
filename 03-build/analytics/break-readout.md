@@ -61,7 +61,7 @@ Real people only: the 5 field-week testers plus everyone new, with the Team devi
 | Did you register for the EPAM course you opened on 23 Nov and again on 4 Dec? We cannot see past the redirect. | Anushki | NTS, asked: log 14. She said she needs new knowledge for work and will "soon choose a course with your help"; whether she registered is still unanswered. |
 | You came back on 4 Dec and looked, but opened no sign-up page. What were you looking for? | Gaga | NTS, done: log 12. "თიბისის კურსებზე ჩავწერე და მაინტერესებდა ჰარვარდის კურსიც ხომარ ამეღო" ("I signed up for TBC courses and was wondering whether I should take the Harvard course too.") |
 
-Also asked on 4 Dec: Leo, log 13 ("კი დავიწყე ჯერჯერობით მომწონს", "Yes, I started; so far I like it": the first student who says he started a course after opening its sign-up page from our list), and Temuri and Nino-CS, log 15 (interested in CS50x and its deadline, a date we cannot back up from Harvard's page).
+Also asked on 4 Dec: Leo, log 13 ("კი დავიწყე ჯერჯერობით მომწონს", "Yes, I started; so far I like it": the first student who says he started a course after opening its sign-up page from our list), Nino-CS, log 15 (interested in CS50x and its deadline, a date we cannot back up from Harvard's page), and Temuri, log 16 (wanted to know whether TBC courses had been added; with Gaga, log 12, the second student to bring up TBC unprompted).
 
 ## 6. Claims
 
