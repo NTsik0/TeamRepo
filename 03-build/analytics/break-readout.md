@@ -57,11 +57,11 @@ Real people only: the 5 field-week testers plus everyone new, with the Team devi
 
 | Question | Who we ask (code name) | Asked by, and by when |
 |---|---|---|
-| What made you open the list again on 4 Dec? Did you post the link anywhere that day? | BeKa | NTS, before Lab 9 |
-| Did you register for the EPAM course you opened on 23 Nov and again on 4 Dec? We cannot see past the redirect. | Anushki | GTS, before Lab 9 |
-| You came back on 4 Dec and looked, but opened no sign-up page. What were you looking for? | Gaga | NTS, before Lab 9 |
+| What made you open the list again on 4 Dec? Did you post the link anywhere that day? | BeKa | NTS, done: log 11. "ახალი კურსების ნახვა მინდოდა, კარგი კურსები იყო წინაზე და დამაინტერესა" ("I wanted to see new courses; last time there were good courses and it got me interested.") He did not say whether he posted the link. |
+| Did you register for the EPAM course you opened on 23 Nov and again on 4 Dec? We cannot see past the redirect. | Anushki | NTS, asked: log 14. She said she needs new knowledge for work and will "soon choose a course with your help"; whether she registered is still unanswered. |
+| You came back on 4 Dec and looked, but opened no sign-up page. What were you looking for? | Gaga | NTS, done: log 12. "თიბისის კურსებზე ჩავწერე და მაინტერესებდა ჰარვარდის კურსიც ხომარ ამეღო" ("I signed up for TBC courses and was wondering whether I should take the Harvard course too.") |
 
-Log every conversation in `01-discovery/interview-logs/`, starting from `11-...`. Verbatim quotes only.
+Also asked on 4 Dec: Leo, log 13 ("კი დავიწყე ჯერჯერობით მომწონს", "Yes, I started; so far I like it": the first student who says he started a course after opening its sign-up page from our list), and Temuri and Nino-CS, log 15 (interested in CS50x and its deadline, a date we cannot back up from Harvard's page).
 
 ## 6. Claims
 
