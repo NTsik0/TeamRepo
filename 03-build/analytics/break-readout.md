@@ -83,9 +83,9 @@ Log every conversation in `01-discovery/interview-logs/`, starting from `11-...`
 |---|---|---|---|
 | Gio-2, 2nd-year CS student (log 10) | Direct message. He "forgot to check" a course open 15 to 30 days, which is exactly the case our list is for. | GTS | Sent by GTS, by 4 Dec |
 | Niko, introduced by Gio-2 (log 10) | Through Gio-2. A friend passing it on is how 9 of 10 heard about courses. | GTS | Sent by GTS, by 4 Dec |
-| Temuri, 2nd-year CS student (log 05) | In person or Discord. He missed a TBC course "a year before" (log 05). | NTS | Not yet |
-| Nino-CS, 3rd-year CS student (log 03) | In person. She missed "Do IT" by a day (log 03). | NTS | Not yet |
-| Giorgi, introduced by Nino-CS (log 03) | Through Nino-CS. Same evidence: friend-to-friend. | NTS, after Nino-CS | Not yet |
+| Temuri, 2nd-year CS student (log 05) | In person or Discord. He missed a TBC course "a year before" (log 05). | NTS | Sent by NTS, Fri 4 Dec |
+| Nino-CS, 3rd-year CS student (log 03) | In person. She missed "Do IT" by a day (log 03). | NTS | Sent by NTS, Fri 4 Dec |
+| Giorgi, introduced by Nino-CS (log 03) | Through Nino-CS. Same evidence: friend-to-friend. | NTS, after Nino-CS | NTS asked Nino-CS to forward it, Fri 4 Dec |
 
 **The exact message we sent:** GTS adds his message to Gio-2 here, exactly as sent.
 
