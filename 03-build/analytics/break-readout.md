@@ -70,10 +70,10 @@ Log every conversation in `01-discovery/interview-logs/`, starting from `11-...`
 
 ## 7. What changes
 
-**Comes off the plan:** a hand-sent "new course" reminder. 3 of 5 testers came back with no reminder at all.
+**Comes off the plan, for now:** a hand-sent "new course" reminder as our next test. 3 of 5 testers came back with no reminder. That does not show reminders are unnecessary for everyone (log 10 still says "forgot to check it on time"), so the reminder goes back to the cut list, not out of the product.
 **Goes on:** new real courses on the list every week. Nothing has been added since 20 Nov, and 9 of 13 new visitors left without opening a sign-up page.
 
-`Wk8 · Field-week read: predicted 4 sign-up page opens from real people, real 13 (7 people; reconcile 13 = 13); 3 of 5 testers came back on their own on 4 Dec; widest drop between the list and the sign-up page for new visitors (13 to 4), actor: a new visitor arriving through someone else's link to a list unchanged since 20 Nov; hand-sent reminder off, new real courses every week on (Experiment 1) · evidence: 03-build/analytics/break-readout.md, 03-build/experiments/experiment-1.md · owner: NTS`
+`Wk8 · Field-week read: predicted 4 sign-up page opens from real people, real 13 (7 people; reconcile 13 = 13); 3 of 5 testers came back on their own on 4 Dec; widest drop between the list and the sign-up page for new visitors (13 to 4), actor: a new visitor arriving through someone else's link to a list unchanged since 20 Nov; hand-sent reminder back on the cut list for now, new real courses every week on (Experiment 1) · evidence: 03-build/analytics/break-readout.md, 03-build/experiments/experiment-1.md · owner: NTS`
 
 ## 8. Who is next
 

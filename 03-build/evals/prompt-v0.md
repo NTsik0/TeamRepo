@@ -16,12 +16,12 @@ Rules:
 1. `closes_at` is the last day a student can still register. It is never the day the course starts or ends. If the text gives no registration deadline, write "not stated".
 2. Write dates as YYYY-MM-DD. If the year is not written, take it from `{found_on}` only when the date can only fall in that year or the next. Otherwise write "not stated".
 3. `hours_total` is the total number of hours as the provider writes it. If it is only given per week or per month, write "not stated", and add the calculation in `note`.
-4. `has_certificate` is true only if the text says a certificate is given. Otherwise it is false, and the `note` says "not stated".
+4. `has_certificate` is true only if the text says a certificate is given, false only if it says there is none. Otherwise write "not stated".
 5. `signup_url` must appear in the text exactly. Never build a link from the provider's name. A QR code, "link in bio" or "apply on our website" means "not stated".
 6. Status:
    - `closed` if the text says registration is closed or no longer active, or the deadline is before `{found_on}`.
    - `not free` if the text names a price or fee for students.
-   - `needs checking` if `closes_at`, `opens_at` or `signup_url` is "not stated".
+   - `needs checking` if `closes_at`, `opens_at` or `signup_url` is "not stated"; if the text does not say the course is free; or if `opens_at` is after `{found_on}` (registration has not opened yet).
    - `ready to add` otherwise.
 7. Keep the announcement's language for `title` and `provider`. Do not translate names.
 8. For every field, quote the exact words you took it from.
@@ -34,7 +34,7 @@ Answer with this JSON and nothing else:
   "title":           { "value": "...", "quote": "..." },
   "provider":        { "value": "...", "quote": "..." },
   "hours_total":     { "value": 0,     "quote": "..." },
-  "has_certificate": { "value": false, "quote": "..." },
+  "has_certificate": { "value": true,  "quote": "..." },
   "opens_at":        { "value": "YYYY-MM-DD", "quote": "..." },
   "closes_at":       { "value": "YYYY-MM-DD", "quote": "..." },
   "signup_url":      { "value": "https://...", "quote": "..." },
