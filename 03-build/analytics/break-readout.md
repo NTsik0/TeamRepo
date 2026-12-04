@@ -89,6 +89,14 @@ Log every conversation in `01-discovery/interview-logs/`, starting from `11-...`
 
 **The exact message we sent (NTS to Temuri and Nino-CS on Instagram, Fri 4 Dec):** "გამარჯობა, ჩვენი KIU-ს პროექტისთვის გავაკეთეთ უფასო კურსების სია, რომლებზეც რეგისტრაცია ახლა ღიაა. ამ კვირაში 7-მა ადამიანმა ამ სიიდან რეგისტრაციის გვერდი გახსნა. ხუთშაბათამდე ერთხელ გახსნი და მეტყვი, რა გაკლდა? https://team-repo-whfx.vercel.app" ("Hi, for our KIU project we made a list of free courses with registration open right now. This week 7 people opened a sign-up page from it. Could you open it once before Thursday and tell me what was missing?")
 
-**GTS to Gio-2:** GTS adds his message here, exactly as sent.
+**GTS to Gio-2 (Fri 4 Dec 2026):**
+
+> სალამი, უნივერსიტეტის პროექტისთვის შევქმენით საიტი, სადაც თავმოყრილია უფასო კურსები, რომლებზეც რეგისტრაცია მიმდინარეობს.
+>
+> გადახედე, როცა დრო გექნება:
+> https://team-repo-whfx.vercel.app
+>
+> ნიკოსაც გაუგზავნე ეს ლინკი, თუ შეგიძლია.
 
 **Target before Lab 9:** 5 new people with a working link.
+
