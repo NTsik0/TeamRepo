@@ -14,6 +14,14 @@
 ## Summary
 
 She answered why she came, not whether she registered: she needs new knowledge for work and expects to choose a course soon "with your help". ★ She sees the list as help in choosing, not only as a list of links. Whether she registered for EPAM is still unknown.
-**Next:** Ask again, plainly: "Did you register for the EPAM course, yes or no?"
+## Second follow-up (4 Dec, same evening)
+
+- **Question sent:** "EPAM-ის კურსზე დარეგისტრირდი? კი თუ არა?" ("Did you register for the EPAM course? Yes or no?")
+- **Answer (Georgian, exactly as written):** "კიკი დავრეგისტრირდი არაფერმა შემაფერხა"
+- **Answer (English, our translation):** "Yes, yes, I registered, nothing held me back."
+
+★ She registered for an EPAM course after opening its sign-up page from our list: the second student (after Leo, log 13) who confirms a real step past the redirect. She opened both EPAM sign-up pages (Data Analytics & QE on 23 Nov and 4 Dec, Modern SAP on 4 Dec), so which one she registered for is not yet known.
+
+**Next:** Ask which EPAM course she registered for.
 
 Written the same day, from the reply as received.
