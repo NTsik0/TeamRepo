@@ -83,11 +83,11 @@ Log every conversation in `01-discovery/interview-logs/`, starting from `11-...`
 |---|---|---|---|
 | Gio-2, 2nd-year CS student (log 10) | Direct message. He "forgot to check" a course open 15 to 30 days, which is exactly the case our list is for. | GTS | Sent by GTS, by 4 Dec |
 | Niko, introduced by Gio-2 (log 10) | Through Gio-2. A friend passing it on is how 9 of 10 heard about courses. | GTS | Sent by GTS, by 4 Dec |
-| Temuri, 2nd-year CS student (log 05) | In person or Discord. He missed a TBC course "a year before" (log 05). | NTS | Sent by NTS, Fri 4 Dec |
-| Nino-CS, 3rd-year CS student (log 03) | In person. She missed "Do IT" by a day (log 03). | NTS | Sent by NTS, Fri 4 Dec |
+| Temuri, 2nd-year CS student (log 05) | Instagram message. He missed a TBC course "a year before" (log 05). | NTS | Sent by NTS, Fri 4 Dec |
+| Nino-CS, 3rd-year CS student (log 03) | Instagram message. She missed "Do IT" by a day (log 03). Nini came in from Instagram, and 5 new visitors from links opened inside Facebook, Instagram or Messenger. | NTS | Sent by NTS, Fri 4 Dec |
 | Giorgi, introduced by Nino-CS (log 03) | Through Nino-CS. Same evidence: friend-to-friend. | NTS, after Nino-CS | NTS asked Nino-CS to forward it, Fri 4 Dec |
 
-**The exact message we sent (NTS to Temuri and Nino-CS, Fri 4 Dec):** "გამარჯობა, ჩვენი KIU-ს პროექტისთვის გავაკეთეთ უფასო კურსების სია, რომლებზეც რეგისტრაცია ახლა ღიაა. ამ კვირაში 7-მა ადამიანმა ამ სიიდან რეგისტრაციის გვერდი გახსნა. ხუთშაბათამდე ერთხელ გახსნი და მეტყვი, რა გაკლდა? https://team-repo-whfx.vercel.app" ("Hi, for our KIU project we made a list of free courses with registration open right now. This week 7 people opened a sign-up page from it. Could you open it once before Thursday and tell me what was missing?")
+**The exact message we sent (NTS to Temuri and Nino-CS on Instagram, Fri 4 Dec):** "გამარჯობა, ჩვენი KIU-ს პროექტისთვის გავაკეთეთ უფასო კურსების სია, რომლებზეც რეგისტრაცია ახლა ღიაა. ამ კვირაში 7-მა ადამიანმა ამ სიიდან რეგისტრაციის გვერდი გახსნა. ხუთშაბათამდე ერთხელ გახსნი და მეტყვი, რა გაკლდა? https://team-repo-whfx.vercel.app" ("Hi, for our KIU project we made a list of free courses with registration open right now. This week 7 people opened a sign-up page from it. Could you open it once before Thursday and tell me what was missing?")
 
 **GTS to Gio-2:** GTS adds his message here, exactly as sent.
 
