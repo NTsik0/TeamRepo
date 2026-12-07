@@ -47,16 +47,16 @@ Each of us grades the "Every field quoted" check on the same ten outputs, alone,
 
 | # | NTS | GTS | Agree? |
 |---|---|---|---|
-| 02 | | | |
-| 07 | | | |
-| 08 | | | |
-| 09 | | | |
-| 11 | | | |
-| 12 | | | |
-| 16 | | | |
-| 17 | | | |
-| 19 | | | |
-| 21 | | | |
+| 02 | pass | | |
+| 07 | pass | | |
+| 08 | pass | | |
+| 09 | pass | | |
+| 11 | FAIL (`hours_total` is "not stated" but its quote is not empty) | | |
+| 12 | pass | | |
+| 16 | pass | | |
+| 17 | pass | | |
+| 19 | pass | | |
+| 21 | pass | | |
 
 **Agreed on:** [n] of 10. **Judge (a different, smaller model, given our conditions) against us, same ten:** [n] of 10.
 

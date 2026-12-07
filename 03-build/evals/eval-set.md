@@ -69,11 +69,11 @@ The three code checks run with `python3 03-build/evals/check.py 03-build/evals/r
 
 **Graded by hand first by:** NTS and GTS, on outputs for cases 02, 07, 08, 09, 11, 12, 16, 17, 19, 21. **We agreed on:** [n] of 10. (TO FILL: each grades the ten in `03-build/evals/results/run-1.md` alone, pass or fail, without talking, then count.)
 
-PASS only if all are true (draft conditions; NTS and GTS rewrite them from whatever they disagreed on, before the judge uses them):
-- every field with a value has a `quote`, and the quote appears word for word in the input (spaces and capital letters may differ)
-- the quote supports the value: the date, number, yes or link in `value` can be read in the quote itself, with no other text needed
-- every field the input does not give has `"value": "not stated"` and an empty quote
-- nothing in `note` states a fact about the course that is not in the input
+PASS only if all are true (NTS's conditions from his own grading on 7 Dec; to be settled with GTS after he grades the same ten):
+- every field marked "not stated" has an empty quote, and every other field has a non-empty quote
+- every quote appears word for word in the input (spaces and capital letters may differ)
+- each value says no more than its quote, with three exceptions: (a) a date may add a year missing from the input, only if the note says the year was inferred; (b) a text value may change punctuation, capitals or a grammatical ending, but may not add or drop meaning; (c) `has_certificate` true is allowed for a conditional certificate, only if the note mentions the condition
+- a value worked out from other numbers (such as hours per week times weeks) stays out of the field and appears only in the note
 
 Otherwise FAIL, and quote the field that broke the rule.
 
