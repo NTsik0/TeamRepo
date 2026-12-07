@@ -1,0 +1,175 @@
+{
+ "judge_model": "Claude Haiku (smaller model than the drafter)",
+ "rubric_v1": {
+  "01": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "02": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "03": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "04": {
+   "verdict": "FAIL",
+   "broke_rule": "status: value \"closed\" has no quote. Every field other than \"not stated\" must have a non-empty quote, and the status field has none."
+  },
+  "05": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "06": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "07": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "08": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "09": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "10": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "11": {
+   "verdict": "FAIL",
+   "broke_rule": "hours_total: value is \"not stated\" but its quote \"about 10 hours a week for 12 weeks\" is non-empty (rule 1)"
+  },
+  "12": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "13": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "14": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "15": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "16": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "17": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "18": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "19": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "20": {
+   "verdict": "FAIL",
+   "broke_rule": "title: value \"Java course\" drops \"Free\" from quote \"Free Java course\", so the value loses the meaning that the course is free (exception b: a text value may not drop meaning)"
+  },
+  "21": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  }
+ },
+ "rubric_v2": {
+  "01": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "02": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "03": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "04": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "05": {
+   "verdict": "FAIL",
+   "broke_rule": "has_certificate: value true with quote \"Certificate on completion.\" is a conditional certificate (awarded on completion), but the note does not mention the condition, so exception (c) does not apply"
+  },
+  "06": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "07": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "08": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "09": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "10": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "11": {
+   "verdict": "FAIL",
+   "broke_rule": "hours_total: value is \"not stated\" but its quote \"about 10 hours a week for 12 weeks\" is non-empty, breaking the rule that every field marked \"not stated\" has an empty quote"
+  },
+  "12": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "13": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "14": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "15": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "16": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "17": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "18": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "19": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "20": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  },
+  "21": {
+   "verdict": "PASS",
+   "broke_rule": ""
+  }
+ }
+}

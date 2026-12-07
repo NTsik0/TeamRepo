@@ -67,17 +67,19 @@ The three code checks run with `python3 03-build/evals/check.py 03-build/evals/r
 
 ## Judge rubric
 
-**Graded by hand first by:** NTS and GTS, on outputs for cases 02, 07, 08, 09, 11, 12, 16, 17, 19, 21. **We agreed on:** [n] of 10. (TO FILL: each grades the ten in `03-build/evals/results/run-1.md` alone, pass or fail, without talking, then count.)
+**Graded by hand first by:** NTS and GTS, alone, on outputs for cases 02, 07, 08, 09, 11, 12, 16, 17, 19, 21 (7 Dec). **We agreed on:** 9 of 10. The one disagreement was case 11: `hours_total` is "not stated", which is right, but its quote holds "about 10 hours a week for 12 weeks". GTS passed it because the value is right; NTS failed it because the prompt says a field that is not stated has an empty quote, and a teammate skimming the draft could read the quote as a total. We kept NTS's rule (first condition below). We also wrote down the year rule both of us had used without saying it (exception a), after noticing that case 09 adds a year without a note.
 
-PASS only if all are true (NTS's conditions from his own grading on 7 Dec; to be settled with GTS after he grades the same ten):
+PASS only if all are true:
 - every field marked "not stated" has an empty quote, and every other field has a non-empty quote
 - every quote appears word for word in the input (spaces and capital letters may differ)
-- each value says no more than its quote, with three exceptions: (a) a date may add a year missing from the input, only if the note says the year was inferred; (b) a text value may change punctuation, capitals or a grammatical ending, but may not add or drop meaning; (c) `has_certificate` true is allowed for a conditional certificate, only if the note mentions the condition
+- each value says no more than its quote, with three exceptions: (a) a date may add a missing year when the date can only fall in the found-on year or the next (prompt rule 2); (b) a text value may change punctuation, capitals or a grammatical ending, but may not add or drop meaning; (c) `has_certificate` true is allowed for a conditional certificate, only if the note mentions the condition
 - a value worked out from other numbers (such as hours per week times weeks) stays out of the field and appears only in the note
+- these rules apply to the seven row fields (`title`, `provider`, `hours_total`, `has_certificate`, `opens_at`, `closes_at`, `signup_url`); `status` and `note` carry no quote
+- a `title` may leave out words that describe the offer rather than the subject (such as free, online, course), but may not change the subject
 
 Otherwise FAIL, and quote the field that broke the rule.
 
-**Judge against human, same ten outputs:** agreed on [n] of 10. (TO FILL after the hand grading. If under 8: what we changed in the rubric.)
+**Judge against human, same ten outputs:** agreed on 10 of 10 (the judge is Claude Haiku, a smaller model than the drafter). On all 21, the first version of these conditions failed 04 and 20 for reasons that were the rubric's, not the drafter's (`status` has no quote; a title dropping "Free"), so we added the last two conditions and graded all 21 again. Details in `results/run-1.md`.
 
 ## The DECISIONS.md line
 

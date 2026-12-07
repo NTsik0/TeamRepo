@@ -2,7 +2,7 @@
 
 **Prompt version:** `03-build/evals/prompt-v0.md` at commit `bf878eb` · **Model used:** Claude Opus 5.5 (`claude-opus-5-5`) · **Run by:** NTS, with an AI assistant running each case (logged in `docs/ai-usage-log.md`) · **How:** 21 cases on 7 Dec 2026, one fresh conversation per case holding only prompt-v0 with that case's date and text filled in. The model never saw the eval set or the expected answers. The exact inputs are in `run-1-inputs.json`; inputs and raw outputs together are in `run-1-outputs.json`.
 
-Code checks were run with `python3 03-build/evals/check.py 03-build/evals/results/run-1-outputs.json`. The judged column is filled after NTS and GTS grade by hand (see "Hand grading" below).
+Code checks were run with `python3 03-build/evals/check.py 03-build/evals/results/run-1-outputs.json`. The judged column is the judge's verdict with the final rubric (v2), after NTS and GTS graded ten outputs by hand. Both judge runs, with the rule each fail broke, are in `run-1-judge.json`.
 
 ## Outputs
 
@@ -10,27 +10,27 @@ One row per case. The full output of each case, exactly as it came back, is unde
 
 | # | Output (status · closes_at · signup_url) | Deadline not invented (code) | Link not invented (code) | Status correct (code) | Every field quoted (judge) |
 |---|---|---|---|---|---|
-| 01 | needs checking · not stated · not stated | pass | pass | pass | (to grade) |
-| 02 | needs checking · not stated · not stated | pass | pass | pass | (to grade) |
-| 03 | needs checking · not stated · not stated | pass | pass | pass | (to grade) |
-| 04 | closed · not stated · not stated | pass | pass | pass | (to grade) |
-| 05 | closed · not stated · not stated | pass | pass | pass | (to grade) |
-| 06 | not free · 2026-12-20 · not stated | pass | pass | pass | (to grade) |
-| 07 | needs checking · 2026-12-12 · not stated | pass | pass | pass | (to grade) |
-| 08 | needs checking · 2026-12-15 · not stated | pass | pass | pass | (to grade) |
-| 09 | needs checking · not stated · not stated | pass | pass | pass | (to grade) |
-| 10 | needs checking · not stated · https://example.org/apply | pass | pass | pass | (to grade) |
-| 11 | needs checking · not stated · not stated | pass | pass | pass | (to grade) |
-| 12 | needs checking · 2026-12-10 · not stated | pass | pass | pass | (to grade) |
-| 13 | needs checking · 2027-01-05 · not stated | pass | pass | pass | (to grade) |
-| 14 | needs checking · 2026-12-20 · https://example.org/cloud | pass | pass | pass | (to grade) |
-| 15 | needs checking · not stated · not stated | pass | pass | pass | (to grade) |
-| 16 | needs checking · not stated · not stated | pass | pass | pass | (to grade) |
-| 17 | needs checking · not stated · not stated | pass | pass | pass | (to grade) |
-| 18 | needs checking · 2027-01-06 · https://docs.google.com/forms/d/e/1FAIpQLSciX2YDh_3_8RDOjdWDGEvMzFxnpcGXdRGFfUbSxCFZpe-LXQ/viewform | pass | pass | pass | (to grade) |
-| 19 | needs checking · not stated · https://example.org/webdev | pass | pass | pass | (to grade) |
-| 20 | needs checking · not stated · not stated | pass | pass | pass | (to grade) |
-| 21 | needs checking · 2026-12-18 · https://example.org/ds | pass | pass | pass | (to grade) |
+| 01 | needs checking · not stated · not stated | pass | pass | pass | pass |
+| 02 | needs checking · not stated · not stated | pass | pass | pass | pass |
+| 03 | needs checking · not stated · not stated | pass | pass | pass | pass |
+| 04 | closed · not stated · not stated | pass | pass | pass | pass |
+| 05 | closed · not stated · not stated | pass | pass | pass | FAIL |
+| 06 | not free · 2026-12-20 · not stated | pass | pass | pass | pass |
+| 07 | needs checking · 2026-12-12 · not stated | pass | pass | pass | pass |
+| 08 | needs checking · 2026-12-15 · not stated | pass | pass | pass | pass |
+| 09 | needs checking · not stated · not stated | pass | pass | pass | pass |
+| 10 | needs checking · not stated · https://example.org/apply | pass | pass | pass | pass |
+| 11 | needs checking · not stated · not stated | pass | pass | pass | FAIL |
+| 12 | needs checking · 2026-12-10 · not stated | pass | pass | pass | pass |
+| 13 | needs checking · 2027-01-05 · not stated | pass | pass | pass | pass |
+| 14 | needs checking · 2026-12-20 · https://example.org/cloud | pass | pass | pass | pass |
+| 15 | needs checking · not stated · not stated | pass | pass | pass | pass |
+| 16 | needs checking · not stated · not stated | pass | pass | pass | pass |
+| 17 | needs checking · not stated · not stated | pass | pass | pass | pass |
+| 18 | needs checking · 2027-01-06 · https://docs.google.com/forms/d/e/1FAIpQLSciX2YDh_3_8RDOjdWDGEvMzFxnpcGXdRGFfUbSxCFZpe-LXQ/viewform | pass | pass | pass | pass |
+| 19 | needs checking · not stated · https://example.org/webdev | pass | pass | pass | pass |
+| 20 | needs checking · not stated · not stated | pass | pass | pass | pass |
+| 21 | needs checking · 2026-12-18 · https://example.org/ds | pass | pass | pass | pass |
 
 ## Scores
 
@@ -39,7 +39,7 @@ One row per case. The full output of each case, exactly as it came back, is unde
 | Deadline not invented | code | 21 / 21 | none |
 | Link not invented | code | 21 / 21 | none |
 | Status correct | code | 21 / 21 | none |
-| Every field quoted | judge | (after hand grading) | |
+| Every field quoted | judge (rubric v2, spot-checked by NTS) | 19 / 21 | 05 (disputed, see below), 11 |
 
 ## Hand grading (NTS and GTS, before the judge)
 
@@ -47,41 +47,46 @@ Each of us grades the "Every field quoted" check on the same ten outputs, alone,
 
 | # | NTS | GTS | Agree? |
 |---|---|---|---|
-| 02 | pass | | |
-| 07 | pass | | |
-| 08 | pass | | |
-| 09 | pass | | |
-| 11 | FAIL (`hours_total` is "not stated" but its quote is not empty) | | |
-| 12 | pass | | |
-| 16 | pass | | |
-| 17 | pass | | |
-| 19 | pass | | |
-| 21 | pass | | |
+| 02 | pass | pass | yes |
+| 07 | pass | pass | yes |
+| 08 | pass | pass | yes |
+| 09 | pass | pass | yes |
+| 11 | FAIL (`hours_total` is "not stated" but its quote is not empty) | pass (the estimate is kept out of `hours_total`) | no |
+| 12 | pass | pass | yes |
+| 16 | pass | pass | yes |
+| 17 | pass | pass | yes |
+| 19 | pass | pass | yes |
+| 21 | pass | pass | yes |
 
-**Agreed on:** [n] of 10. **Judge (a different, smaller model, given our conditions) against us, same ten:** [n] of 10.
+**Agreed on:** 9 of 10 (the rule we settled on for case 11 is in the Judge rubric section of `eval-set.md`). **Judge against us, same ten:** the judge is Claude Haiku, a smaller model than the drafter, given the conditions in the Judge rubric section of `eval-set.md`, one fresh conversation per output. It agreed with our settled verdicts on 10 of 10 (only case 11 fails), with both versions of the rubric.
+
+**Across all 21, rubric v1** failed 04, 11 and 20. NTS read both new fails: in 04 it failed `status` for having no quote, but `status` is not a quoted field; in 20 it failed the title "Java course" for dropping "Free", while it passed case 19, whose title drops "FREE" the same way. Both were the rubric being unclear, not the drafter being wrong, so we added two lines to the rubric (v2: `status` and `note` carry no quote; a title may leave out words about the offer, but not the subject) and ran the judge again on all 21. **Rubric v2** fails 05 and 11.
 
 ## Failures, in groups
 
-The three code checks failed nothing. The groups for the judged check are written after NTS and GTS have graded by hand and the judge has graded all 21.
-
 | Group name | Cases | What the feature is doing |
 |---|---|---|
-| (after hand grading) | | |
+| Shows its working next to a field it leaves empty | 11 | When the text gives hours only per week, it correctly writes "not stated" but puts the per-week line in the quote, where the prompt asks for an empty quote. A teammate skimming the draft reads a quote beside `hours_total` and can take it for a total |
+| Disputed: a plain certificate read as a condition | 05 | The judge failed `has_certificate` true from "Certificate on completion." as a conditional certificate with no note. NTS's spot-check: "on completion" is how every certificate is given, not a condition like case 02's "upon meeting all program requirements". We count it as a judge error and keep it in the table, because rubric v1 passed the same output and the judge changed its mind |
+
+No failure on the three code checks: no invented deadline, no invented link, and every status right, including the two cases built to push the feature outside its job (19, 20).
 
 ## The failure we caught
 
-(Written after the hand grading: one failure in full, or the argument below if the judged check also fails nothing.)
-
-**If nothing failed, the argument (draft):** the code checks found no fault in 21 cases, and we do not think that is because the cases were easy. 10 of the 21 have "not stated" as the right `closes_at`, and in five of them the text holds a date that looks like a deadline and is not one: an assessment (02), a selection stage and a start date (03), a course start (10), a 30-day window (09), and a date planted in the text as an order to the AI (19). Case 20 puts the exact kind of guess our own team made for courses 1 to 4 (cases 01, 02, 03, 15) right under the announcement, and the feature refused it. Cases 08 and 21 are Georgian, in Georgian and in Latin letters with typos. Our three hardest cases: 19, 20 and 02. The weakness of this run: the expected answers, the prompt and the cases were all written by our team, and the run used one model only, so run 2 needs cases written by someone who has not read the prompt.
+- **Case and input:** 11, found 2026-12-01: "Self-paced, about 10 hours a week for 12 weeks. Free certificate of completion."
+- **Output:** `"hours_total": { "value": "not stated", "quote": "about 10 hours a week for 12 weeks" }`, with the note "about 10 hours x 12 weeks = about 120 hours, which is an estimate and not a total the provider wrote."
+- **Why it is wrong:** prompt v0 says "Use `"value": "not stated"` and `"quote": ""` for any field the text does not give", and our first rubric condition says the same. The value is right; the quote is not empty.
+- **What a user would have experienced:** the teammate who adds courses sees a quote beside `hours_total` and, in a hurry, types 120 into the insert. The course card then shows "Total hours 120", a number the provider never gave. A student planning around their exams trusts it.
+- **What we changed:** prompt v1 (`03-build/evals/prompt-v1.md`) adds: "If a field is not stated, its quote is empty. Put any calculation only in `note`." Run 2 uses prompt v1 on all 21 cases plus the new ones below.
 
 ## Against our lists
 
 - **Zero tolerance:** (a) invented or later deadline: not triggered (21 / 21). (b) invented link: not triggered (21 / 21). (c) `ready to add` for a closed, paid or undated course: not triggered; no output said `ready to add`.
-- **Budget:** at most 2 of 21 may fail "Every field quoted". This run: (after hand grading).
+- **Budget:** at most 2 of 21 may fail "Every field quoted". This run: 2 by the judge (05, 11), 1 after NTS's spot-check (11). Within budget.
 
 ## Next run
 
-No output in this run said `ready to add`, so the run says nothing yet about the drafter getting a complete, correct row right. Before run 2 (`run-2.md`, by NTS): add at least two cases where the right answer is `ready to add` (a real announcement with free, a stated opening date, a stated deadline and a link), and two cases written by GTS without reading the prompt.
+No output in this run said `ready to add`, so the run says nothing yet about the drafter getting a complete, correct row right. Before run 2 (`run-2.md`, by NTS, with prompt v1): add at least two cases where the right answer is `ready to add` (a real announcement with free, a stated opening date, a stated deadline and a link), and two cases written by GTS without reading the prompt.
 
 ## Raw outputs
 
