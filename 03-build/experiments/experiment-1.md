@@ -27,7 +27,9 @@ Written before the first day, then frozen. The commit that adds this file is the
 
 One line each day it runs: what happened, and any case that did not follow the plan.
 
-- [day 1]
+- Day 1 — Sat 5 Dec 2026 · GTS · Missed the scheduled registration check and course insertion. No courses added by GTS. This was a deviation from the experiment plan. (written on 7 Dec 2026)
+- Day 2 — Sun 6 Dec 2026 · GTS · Missed the daily course check. No courses added by GTS, and no registration status verified that day. (written on 7 Dec 2026)
+- Day 3 — Mon 7 Dec 2026 · GTS · Updated the local repository, reviewed the Caritas course information and inspected the database schema. Set up a Neon account but did not have access to the team's existing database. The Caritas registration opening date and certificate availability remain unconfirmed, although both fields are required by the database schema. No courses inserted by GTS; the planned intervention remains delayed.
 
 ## Result (filled in when it ends, not before)
 
