@@ -1,0 +1,15 @@
+# SLO sheet
+
+One promise. Not a list.
+
+| | |
+|---|---|
+| **The promise, in our user's words** | "Closes in N days" is the provider's real deadline, so I can still register until that day. Our students miss courses by one or two days: "it was like a day or two days late so I registration was cancelled" (log 05), "it was a day late so I missed an oportunity" (log 03), "while I checked their website time was already past registration" (log 07). A date we guessed is the one thing on our list that can cause exactly that. |
+| **Indicator (how we measure it)** | Property `closes_at_source` (`provider` when the date is quoted from the provider's own page or form, `estimate` when we inferred it) on the north star event `student_opens_signup_page`, from a new `courses.closes_at_source` column. Read in a PostHog Trends insight: count of `student_opens_signup_page` broken down by `closes_at_source`, internal filter on. Cross-check in Neon: `select c.closes_at_source, count(*) from signup_clicks s join courses c on c.id = s.course_id where s.clicked_at > now() - interval '28 days' group by 1;` |
+| **Target and window** | 95 percent of `student_opens_signup_page` events land on a course whose `closes_at_source` is `provider`, over any 28 days |
+| **Error budget** | 1 in 20 sign-up page opens in a 28-day window may be on a course whose closing date is our estimate. At our field-week volume (13 opens in 12 days, about 30 in 28 days) that is 1 open. |
+| **What we do when the budget is spent** | No new feature work in the next sprint until every course on the list has a provider-quoted date: we ask the provider for its deadline, or take the course off the list. NTS decides, because NTS owns the `/go/[id]` route and the north star. |
+| **Today, with honest numbers** | The property is not live yet, but we can count by hand: from 23 Nov to 4 Dec the list held 3 courses (CS50x, EPAM Data Analytics & QE, EPAM Modern SAP Development), and all three `closes_at` values are our own estimates, not on the providers' pages (eval cases 02, 03, 15). So all 13 real `student_opens_signup_page` events (break-readout section 1) were on estimated dates: 0 of 13 met the promise. The budget is spent on day one. 13 is also too few to claim any percentage; the method is set, the claim waits for volume. |
+| **Known risk** | Providers that publish no registration deadline at all (TBC, EPAM Campus, CS50x as read on 4 Dec). If the only courses students want have no published date, we either keep them as `estimate` and break the promise, or take them off and lose the courses students ask for (logs 12 and 16 asked for TBC). |
+
+**The property is not live yet.** It is in `03-build/analytics/event-schema.md` with `Live: no`. NTS adds it by Sun 13 Dec: one column in Neon (`alter table courses add column closes_at_source text not null default 'estimate' check (closes_at_source in ('provider', 'estimate'));`, then set `provider` for any course whose date is quoted from its page), and one property in `app/app/go/[id]/route.ts`. Not before Fri 11 Dec, because Experiment 1 freezes the app code until then.
