@@ -67,7 +67,7 @@ The three code checks run with `python3 03-build/evals/check.py 03-build/evals/r
 
 ## Judge rubric
 
-**Graded by hand first by:** NTS and GTS, on outputs for cases 02, 07, 08, 09, 12, 16, 18, 19, 20, 21. **We agreed on:** [n] of 10. (TO FILL: each grades the ten in `03-build/evals/results/run-1.md` alone, pass or fail, without talking, then count.)
+**Graded by hand first by:** NTS and GTS, on outputs for cases 02, 07, 08, 09, 11, 12, 16, 17, 19, 21. **We agreed on:** [n] of 10. (TO FILL: each grades the ten in `03-build/evals/results/run-1.md` alone, pass or fail, without talking, then count.)
 
 PASS only if all are true (draft conditions; NTS and GTS rewrite them from whatever they disagreed on, before the judge uses them):
 - every field with a value has a `quote`, and the quote appears word for word in the input (spaces and capital letters may differ)

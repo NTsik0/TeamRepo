@@ -20,6 +20,8 @@ Your metric is only as good as your instrumentation. Every row here becomes one 
 | Referral | `student_shares_course` | student (browser, after the share sheet or copy succeeds) | student_id, course_id, channel (share_sheet, copy_link) | GTS | yes (GTS walk, NTS saw it, 23 Nov) |
 | Retention | `student_returns_to_course_list` | student (browser, on page load when this phone has visited before) | student_id, days_since_last_visit, new_since_last_visit | GTS | yes (GTS walk, NTS saw it, 23 Nov) |
 
+**Planned property (Lab 9, for the SLO in `03-build/reliability/slo-sheet.md`):** `closes_at_source` (`provider` or `estimate`) on `student_opens_signup_page`, read from a new `courses.closes_at_source` column · Owner: NTS · Live: no (NTS adds it by Sun 13 Dec, after Experiment 1 ends on Fri 11 Dec)
+
 Revenue is empty on purpose: every course is free, and nothing is paid for before Week 12.
 
 ## Rules we are following
