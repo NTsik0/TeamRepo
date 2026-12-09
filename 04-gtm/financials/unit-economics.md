@@ -1,0 +1,81 @@
+# Unit economics
+
+**Save this file as:** `04-gtm/financials/unit-economics.md`
+**Filled-in example:** `Lab-10/examples/unit-economics.md` (Sakhli)
+
+Labels used in this file: **observed** (it happened and you counted it), **decided** (you chose it), **guessed** (nobody has seen it yet).
+
+## 1. What we believed (pause 1, pasted unchanged)
+
+| | Our gut number |
+|---|---|
+| Cost to get one person using it | [GEL] |
+| What they would pay per month | [GEL] |
+| How many months they would stay | [months] |
+| The one we were least sure of | [which, and why] |
+
+## 2. What one active user cost us
+
+| | Amount |
+|---|---|
+| Hours spent getting people to use it: [list the visits, calls, messages, setups, and who did them] | [hours] x [your hourly rate] GEL = [GEL] |
+| Cash spent: [on what] | [GEL] |
+| **Total** | [GEL] |
+| People reached (given a working link or account): [how you counted] | [number] |
+| Active users (used it for its purpose at least once): [how you counted, and the PostHog event] | [number] |
+| **Cost per active user** | [total divided by active users] GEL |
+
+## 3. Our inputs, labelled
+
+| Input | Value | Label | If observed: how many, and when. If guessed: why this number |
+|---|---|---|---|
+| Reach: new people per month | | | |
+| Cost to reach one person, GEL | | | |
+| Activate: share who become active | | | |
+| Pay: share of active users who pay | | | |
+| Price per month, GEL | | | |
+| Cost to serve one customer per month, GEL: [model calls, messages, hosting, your minutes] | | | |
+| Leave: share of paying customers who leave each month | | | |
+
+Guesses counted: [number] of 7.
+
+## 4. One customer
+
+| Result | How | Value | Label |
+|---|---|---|---|
+| Margin per month | price minus cost to serve | | |
+| Months a customer stays | 1 divided by Leave | | |
+| Lifetime value (LTV) | margin x months | | |
+| Cost per paying customer (CAC) | cost to reach one, divided by (Activate x Pay) | | |
+| LTV to CAC | | | |
+| Payback, in months | CAC divided by margin | | |
+
+What changed from section 1, in one sentence: [which gut number was furthest out, and by how much]
+
+## 5. The kill assumption
+
+| The guess | Worst value we could plausibly see | LTV to CAC then |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+**The business fails if:** [one sentence about a specific person doing or not doing a specific thing]
+**We will know by:** [a date, or an event you can observe]
+**Who finds out:** [initials]
+**Our counter-move, if we have one:** [what you would change that needs no new code, and which new assumption that leaves you with]
+
+## 6. The investor's three questions
+
+| The cell they will push on | Our answer: "It is a guess. We find out by ___, by ___." |
+|---|---|
+| | |
+| | |
+| | |
+
+Default alive or default dead, on today's costs and today's revenue: [one word, and the reason]
+The question we could not answer in the lab: [write it, and who will find the answer]
+
+## 7. One salary
+
+One modest salary for a year: [GEL]. What one customer brings in a year, after the cost of serving them: [GEL]. Customers needed to pay one person: [number]. Customers like this that exist and that we can reach: [number, and how you counted].
