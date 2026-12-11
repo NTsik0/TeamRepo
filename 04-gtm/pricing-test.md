@@ -49,6 +49,6 @@ If it fails: we do not lower the price. NTS messages each student who said no an
 | Anushki | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
 | BeKa | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
 | Leo | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
-| Temuri | not yet asked | | |
+| Temuri | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
 
-Result against section 5: open. 4 of 5 asked on Fri 11 Dec at 17:26, no replies yet.
+Result against section 5: open. All 5 asked on Fri 11 Dec at 17:26, no replies yet.
