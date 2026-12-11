@@ -53,4 +53,6 @@ If it fails: we do not lower the price. NTS messages each student who said no an
 
 Their words are NTS's English rendering of the Instagram replies, received by 17:37 on Fri 11 Dec.
 
-Result against section 5: success. All 5 answered on Fri 11 Dec; 4 of 5 gave a date (Temuri 11 Dec, Anushki 15 to 17 Dec, BeKa 17 Dec, Leo 17 Dec), above the threshold of 2. Nino-CS said not now, because she is on a course. The dates are promises, not payments yet: NTS collects 0.99 GEL on the day each one named. The five are our warmest contacts (field-week testers and interviewees), not a random sample. The Pay row in `04-gtm/financials/unit-economics.md` changes to observed when the test closes on Fri 18 Dec, with the payments that arrived by then.
+Result against section 5: success, closed on Fri 11 Dec, when all 5 had answered. 4 of 5 gave a date (Temuri 11 Dec, Anushki 15 to 17 Dec, BeKa 17 Dec, Leo 17 Dec), above the threshold of 2. Nino-CS said not now, because she is on a course. The five are our warmest contacts (field-week testers and interviewees), not a random sample.
+
+One change from section 6, decided on Fri 11 Dec after the replies: we do not collect the payments. NTS tells the four that this was a price test for our course project, that they will not be charged, and that they still get the reminders free. So the Pay row in `04-gtm/financials/unit-economics.md` is observed as "4 of 5 gave a date to pay 0.99 GEL", not "4 paid". The `DECISIONS.md` Wk10 line records the result.
