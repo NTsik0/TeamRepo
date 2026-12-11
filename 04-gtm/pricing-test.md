@@ -45,10 +45,10 @@ If it fails: we do not lower the price. NTS messages each student who said no an
 
 | Code name | Asked on (day of the week is enough) | What they did | Their words |
 |---|---|---|---|
-| Nino-CS | not yet asked | | |
-| Anushki | not yet asked | | |
-| BeKa | not yet asked | | |
-| Leo | not yet asked | | |
+| Nino-CS | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
+| Anushki | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
+| BeKa | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
+| Leo | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
 | Temuri | not yet asked | | |
 
-Result against section 5: open, 0 of 5 asked so far.
+Result against section 5: open. 4 of 5 asked on Fri 11 Dec at 17:26, no replies yet.
