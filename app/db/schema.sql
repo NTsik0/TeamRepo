@@ -9,8 +9,14 @@ create table if not exists courses (
   opens_at        date        not null,              -- the day registration opened
   closes_at       date        not null,              -- the last day you can still register
   signup_url      text        not null check (signup_url ~ '^https?://'),
-  added_at        timestamptz not null default now() -- when the team added it; drives the "New" label
+  added_at        timestamptz not null default now(), -- when the team added it; drives the "New" label
+  closes_at_source text       not null default 'estimate'
+                  check (closes_at_source in ('provider', 'estimate')) -- provider: closes_at quoted from the provider's own page or form
 );
+
+-- Added on the live database on 11 Dec 2026, for the SLO (03-build/reliability/slo-sheet.md):
+-- alter table courses add column closes_at_source text not null default 'estimate' check (closes_at_source in ('provider', 'estimate'));
+-- update courses set closes_at_source = 'provider' where id in (5, 6); -- Caritas form: "განცხადების მიღება დასრულდება 2027 წლის 6 იანვარს." (eval case 18)
 
 create table if not exists signup_clicks (
   id          serial primary key,
