@@ -4,15 +4,15 @@ Sections 1 to 6 were committed before the first ask. After the first ask, sectio
 
 ## 1. Hypothesis
 
-At least 2 of our 5 named students give a date, by Fri 18 Dec 2026, on which they will pay 1.99 GEL for their first month of reminders before a course on our list closes.
+At least 2 of our 5 named students give a date, by Fri 18 Dec 2026, on which they will pay 0.99 GEL for their first month of reminders before a course on our list closes.
 
 ## 2. The ask
 
 The exact words, with the number in them (sent in Georgian by NTS, as an Instagram message in the same thread as our earlier follow-ups):
 
-> "გამარჯობა! ჩვენს კურსების სიას ვამატებთ შეხსენებას: როცა შენთვის საინტერესო უფასო კურსზე რეგისტრაცია იხურება, 3 დღით ადრე მოგწერთ. ეს ღირს 1.99 ლარი თვეში. თუ გინდა, მომწერე, რომელ დღეს გადაიხდი პირველ თვეს, 18 დეკემბრამდე."
+> "გამარჯობა! ჩვენს კურსების სიას ვამატებთ შეხსენებას: როცა შენთვის საინტერესო უფასო კურსზე რეგისტრაცია იხურება, 3 დღით ადრე მოგწერთ. ეს ღირს 0.99 ლარი თვეში. თუ გინდა, მომწერე, რომელ დღეს გადაიხდი პირველ თვეს, 18 დეკემბრამდე."
 
-Our English translation: "Hi! We're adding a reminder to our course list: when registration for a free course you're interested in is about to close, we'll message you 3 days before. It costs 1.99 lari a month. If you want it, write me the day you'll pay for the first month, by 18 December."
+Our English translation: "Hi! We're adding a reminder to our course list: when registration for a free course you're interested in is about to close, we'll message you 3 days before. It costs 0.99 lari a month. If you want it, write me the day you'll pay for the first month, by 18 December."
 
 Which kind of commitment this is: dated commitment.
 
@@ -38,7 +38,7 @@ Success: 2 or more of 5. Failure: 0 of 5. Anything between (1 of 5): we ask five
 
 ## 6. Decision rule
 
-If it succeeds: the 1.99 GEL reminder becomes the only paid offer in our model, and the Pay row changes from guessed to observed, with "n of 5, 11 to 18 Dec" beside it. NTS collects the first payment on the day each student named.
+If it succeeds: the 0.99 GEL reminder becomes the only paid offer in our model, and the Pay row changes from guessed to observed, with "n of 5, 11 to 18 Dec" beside it. NTS collects the first payment on the day each student named.
 If it fails: we do not lower the price. NTS messages each student who said no and asks one question: "რისთვის გადაიხდიდი, თუ საერთოდ?" ("What would you pay for, if anything?"), and logs the answers. The next test is the counter-move in `04-gtm/financials/unit-economics.md`, section 5: a provider asked to pay per student we send.
 
 ## 7. What happened (filled in after each ask)
