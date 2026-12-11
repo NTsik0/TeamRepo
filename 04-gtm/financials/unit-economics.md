@@ -22,7 +22,7 @@ Labels used in this file: **observed** (it happened and you counted it), **decid
 | Cash spent: [on what] | [GEL] |
 | **Total** | [GEL] |
 | People reached (given a working link or account): [how you counted] | [number] |
-| Active users (used it for its purpose at least once): [how you counted, and the PostHog event] | [number] |
+| Active users (used it for its purpose at least once): real people who opened at least one sign-up page, event `student_opens_signup_page`, counted as distinct `student_id` in Neon `signup_clicks` from 23 Nov to 11 Dec 2026 (read by Claude for NTS on 11 Dec, 16:39 Tbilisi), team and test devices 62085ef9, fe932f7a, 3f049df3, 06b6503f, 367f47e7 excluded; 14 taps from 7 people (3 field-week testers, 4 people we never contacted), the last real tap on 4 Dec | 7 |
 | **Cost per active user** | [total divided by active users] GEL |
 
 ## 3. Our inputs, labelled
