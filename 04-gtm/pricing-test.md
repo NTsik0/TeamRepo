@@ -49,7 +49,7 @@ If it fails: we do not lower the price. NTS messages each student who said no an
 | Anushki | Fri 11 Dec, 17:26, Instagram, by NTS | Gave dates: 15, 16 or 17 Dec. Counted as a date given, the latest being 17 Dec | "yes why not I am searching for courses 15-16-17 dec" |
 | BeKa | Fri 11 Dec, 17:26, Instagram, by NTS | Gave a date: 17 Dec | "maybe, probably yes. 17 dec." |
 | Leo | Fri 11 Dec, 17:26, Instagram, by NTS | Gave a date: 17 Dec | "sure 17" |
-| Temuri | Fri 11 Dec, 17:26, Instagram, by NTS | Gave a date: today, Fri 11 Dec, after NTS asked which day | First: "yes for sure, I miss courses too much; time matters? Anyday". Then: today, 11 Dec |
+| Temuri | Fri 11 Dec, 17:26, Instagram, by NTS | Gave a date: today, Fri 11 Dec | "yes for sure, I miss courses too much; time matters? Anyday", and then: today, 11 Dec |
 
 Their words are NTS's English rendering of the Instagram replies, received by 17:37 on Fri 11 Dec.
 
