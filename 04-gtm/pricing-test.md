@@ -10,9 +10,9 @@ At least 2 of our 5 named students give a date, by Fri 18 Dec 2026, on which the
 
 The exact words, with the number in them (sent in Georgian by NTS, as an Instagram message in the same thread as our earlier follow-ups):
 
-> "გამარჯობა! ჩვენს კურსების სიას ვამატებთ შეხსენებას: როცა შენთვის საინტერესო უფასო კურსზე რეგისტრაცია იხურება, 3 დღით ადრე მოგწერთ. ეს ღირს 0.99 ლარი თვეში. თუ გინდა, მომწერე, რომელ დღეს გადაიხდი პირველ თვეს, 18 დეკემბრამდე."
+> "გამარჯობა! ჩვენს კურსების სიას ვამატებთ შეხსენებას: როცა შენთვის საინტერესო უფასო კურსზე რეგისტრაცია იხურება, 3 დღით ადრე მოგწერთ. ეს ღირს 0.99 ლარი თვეში. თუ გინდა, 18 დეკემბრამდე მომწერე, რომელ დღეს გადაიხდი პირველი თვის საფასურს."
 
-Our English translation: "Hi! We're adding a reminder to our course list: when registration for a free course you're interested in is about to close, we'll message you 3 days before. It costs 0.99 lari a month. If you want it, write me the day you'll pay for the first month, by 18 December."
+Our English translation: "Hi! We're adding a reminder to our course list: when registration for a free course you're interested in is about to close, we'll message you 3 days before. It costs 0.99 lari a month. If you want it, write me by 18 December the day you'll pay the first month's fee."
 
 Which kind of commitment this is: dated commitment.
 
