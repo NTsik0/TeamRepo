@@ -45,10 +45,12 @@ If it fails: we do not lower the price. NTS messages each student who said no an
 
 | Code name | Asked on (day of the week is enough) | What they did | Their words |
 |---|---|---|---|
-| Nino-CS | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
-| Anushki | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
-| BeKa | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
+| Nino-CS | Fri 11 Dec, 17:26, Instagram, by NTS | No date given: counts as no (section 4) | "maybe but not now because I am on active course right now" |
+| Anushki | Fri 11 Dec, 17:26, Instagram, by NTS | Gave dates: 15, 16 or 17 Dec. Counted as a date given, the latest being 17 Dec | "yes why not I am searching for courses 15-16-17 dec" |
+| BeKa | Fri 11 Dec, 17:26, Instagram, by NTS | Gave a date: 17 Dec | "maybe, probably yes. 17 dec." |
 | Leo | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
-| Temuri | Fri 11 Dec, 17:26, Instagram, by NTS | no reply yet | |
+| Temuri | Fri 11 Dec, 17:26, Instagram, by NTS | No day named yet: counts as no until he names one by 18 Dec (section 4) | "yes for sure, I miss courses too much; time matters? Anyday" |
 
-Result against section 5: open. All 5 asked on Fri 11 Dec at 17:26, no replies yet.
+Their words are NTS's English rendering of the Instagram replies, received by 17:32 on Fri 11 Dec.
+
+Result against section 5: success so far. 2 of 5 gave a date (BeKa 17 Dec, Anushki 15 to 17 Dec), which meets the threshold of 2. The test stays open until Fri 18 Dec: Leo has not replied, and Temuri has not named a day. Both dates are promises: NTS collects 0.99 GEL on the day each one named. The Pay row in `04-gtm/financials/unit-economics.md` changes to observed when the test closes on 18 Dec.
