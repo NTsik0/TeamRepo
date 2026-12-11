@@ -9,7 +9,7 @@
 | Prototype | https://team-repo-whfx.vercel.app (the first deployed screen is our prototype; see `DECISIONS.md`, prototype track) |
 | Live product | https://team-repo-whfx.vercel.app |
 | Analytics dashboard (PostHog) | https://us.posthog.com/shared/zANPl17hWYIWHzR_sP2TmomlglNxRA (north star `student_opens_signup_page`, last 30 days; events live since 8 November) |
-| 12-month model | [Google Sheet](https://docs.google.com/spreadsheets/d/1cxcOcxdYWeIsWw3mh-xTD0T9Kh2Dg5Bs75KFMHcbYN4/edit?usp=sharing) (CSV export: `04-gtm/financials/model-12-month.csv`) |
+| 12-month model | [Google Sheet](https://docs.google.com/spreadsheets/d/1FgyclTjqJoigKb_9Qj6iswaNOyh0UDnvYTjYHNiob7U/edit?usp=sharing) (CSV export: `04-gtm/financials/model-12-month.csv`) |
 | Pitch deck | coming Week 13 |
 | One-pager | coming Week 15 |
 
