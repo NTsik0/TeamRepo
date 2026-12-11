@@ -1,51 +1,54 @@
 # Pricing test
 
-**Save this file as:** `04-gtm/pricing-test.md`
-**Filled-in example:** `Lab-10/examples/pricing-test.md` (Sakhli)
-
-Fill in sections 1 to 6 and commit before anyone is asked. After the first ask, sections 1 to 6 do not change.
+Sections 1 to 6 were committed before the first ask. After the first ask, sections 1 to 6 do not change.
 
 ## 1. Hypothesis
 
-[What you believe about willingness to pay, as one sentence that could turn out false. It names who, how many, what they do, and by when.]
+At least 2 of our 5 named students give a date, by Fri 18 Dec 2026, on which they will pay 1.99 GEL for their first month of reminders before a course on our list closes.
 
 ## 2. The ask
 
-The exact words, with the number in them:
+The exact words, with the number in them (sent in Georgian by NTS, as an Instagram message in the same thread as our earlier follow-ups):
 
-> [What you will say or send. It contains a price, a date, and one thing the other person has to do: transfer a deposit, sign a page, or give the date they will pay.]
+> "გამარჯობა! ჩვენს კურსების სიას ვამატებთ შეხსენებას: როცა შენთვის საინტერესო უფასო კურსზე რეგისტრაცია იხურება, 3 დღით ადრე მოგწერთ. ეს ღირს 1.99 ლარი თვეში. თუ გინდა, მომწერე, რომელ დღეს გადაიხდი პირველ თვეს, 18 დეკემბრამდე."
 
-Which kind of commitment this is: [deposit | dated commitment | letter of intent]. If it is a deposit: [how it is paid, and when you return it].
+Our English translation: "Hi! We're adding a reminder to our course list: when registration for a free course you're interested in is about to close, we'll message you 3 days before. It costs 1.99 lari a month. If you want it, write me the day you'll pay for the first month, by 18 December."
+
+Which kind of commitment this is: dated commitment.
 
 ## 3. Who
 
-Five people, by code name. Each one is in your logs or used your product.
+Five people, by code name. Each one is in our logs and used our product.
 
 | Code name | Where we know them from (log number or field week) | Who asks, and how |
 |---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Nino-CS | Logs 03 and 15: missed TBC's "Do IT" by a day; on 4 Dec wanted the CS50x deadline | NTS, Instagram |
+| Anushki | Usability session 4, log 14: opened two sign-up pages on 4 Dec | NTS, Instagram |
+| BeKa | Usability session 3, log 11: came back on 4 Dec to see new courses | NTS, Instagram |
+| Leo | Usability session 5, log 13: started CS50x after our list | NTS, Instagram |
+| Temuri | Logs 05 and 16: missed a TBC course; asked whether TBC courses had been added | NTS, Instagram |
 
 ## 4. What we count
 
-[Transfers, signatures, or dates given. Say what does not count: "interested", "maybe later", "send me the details".]
+A date given: the person names the day they will pay, by Fri 18 Dec 2026. Nothing else counts. "Interested", "maybe later", "send me the details" and a question with no date count as no.
 
 ## 5. Success and failure
 
-Success: [a number, of five]. Failure: [a number, of five]. Anything between: [what you do].
+Success: 2 or more of 5. Failure: 0 of 5. Anything between (1 of 5): we ask five more people from our logs (Nini, Gaga and three interviewees from logs 01 to 10) with the same words and a date 7 days later, and decide on all ten.
 
 ## 6. Decision rule
 
-If it succeeds: [what changes in your model, and which label changes from guessed to observed].
-If it fails: [what you do. Lowering the price is not allowed as the first move. Name the conversation you will have with each person who said no.]
+If it succeeds: the 1.99 GEL reminder becomes the only paid offer in our model, and the Pay row changes from guessed to observed, with "n of 5, 11 to 18 Dec" beside it. NTS collects the first payment on the day each student named.
+If it fails: we do not lower the price. NTS messages each student who said no and asks one question: "რისთვის გადაიხდიდი, თუ საერთოდ?" ("What would you pay for, if anything?"), and logs the answers. The next test is the counter-move in `04-gtm/financials/unit-economics.md`, section 5: a provider asked to pay per student we send.
 
 ## 7. What happened (filled in after each ask)
 
 | Code name | Asked on (day of the week is enough) | What they did | Their words |
 |---|---|---|---|
-| | | | |
+| Nino-CS | not yet asked | | |
+| Anushki | not yet asked | | |
+| BeKa | not yet asked | | |
+| Leo | not yet asked | | |
+| Temuri | not yet asked | | |
 
-Result against section 5: [success, failure, or between], and the `DECISIONS.md` line you added.
+Result against section 5: open, 0 of 5 asked so far.
