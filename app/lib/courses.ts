@@ -11,6 +11,7 @@ export type OpenCourse = {
   added_at: string; // ISO timestamp
   days_until_close: number;
   days_since_opened: number;
+  closes_at_source: "provider" | "estimate"; // provider: quoted from the provider's own page or form
 };
 
 // "Today" is the date in Georgia, so a course closing today still shows until midnight Tbilisi time.
@@ -19,7 +20,7 @@ const TODAY = `(now() at time zone 'Asia/Tbilisi')::date`;
 const OPEN_COURSES = `
   select id, title, provider, hours_total, has_certificate,
          to_char(closes_at, 'YYYY-MM-DD') as closes_at,
-         signup_url, added_at,
+         signup_url, added_at, closes_at_source,
          (closes_at - ${TODAY})::int as days_until_close,
          (${TODAY} - opens_at)::int  as days_since_opened
     from courses
@@ -38,6 +39,7 @@ function toCourse(r: Record<string, unknown>): OpenCourse {
     added_at: new Date(r.added_at as string).toISOString(),
     days_until_close: Number(r.days_until_close),
     days_since_opened: Number(r.days_since_opened),
+    closes_at_source: r.closes_at_source === "provider" ? "provider" : "estimate",
   };
 }
 

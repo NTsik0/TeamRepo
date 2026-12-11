@@ -31,6 +31,7 @@ export async function GET(request: Request, ctx: RouteContext<"/go/[id]">) {
         provider: course.provider,
         days_until_close: course.days_until_close,
         days_since_opened: course.days_since_opened,
+        closes_at_source: course.closes_at_source, // the SLO indicator (03-build/reliability/slo-sheet.md)
       },
     });
     await posthog.flush(); // without this the function can end before the event leaves
