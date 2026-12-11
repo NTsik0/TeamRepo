@@ -5,22 +5,22 @@ Input,Value,Label,"If observed: how many, and when. If guessed: why this number"
 REACH: new people reached each month,18,decided,"What 5 hours of our time bought once: 18 people opened the list 23 Nov to 4 Dec. Nobody new came 5 to 11 Dec, so we have not shown it repeats.",,,,,,,,,,
 "Cost to reach one person, GEL (hours x your hourly rate, plus cash, divided by people reached)",2.78,observed,"50 GEL (about 5 hours x 10 GEL, hours estimated by NTS on 11 Dec, not logged at the time; 0 GEL cash) divided by 18 people reached, 23 Nov to 11 Dec 2026.",,,,,,,,,,
 ACTIVATE: share of people reached who become active,39%,observed,"7 of 18 people reached opened a sign-up page, 23 Nov to 11 Dec 2026 (PostHog, Neon signup_clicks).",,,,,,,,,,
-PAY: share of active users who pay,20%,guessed,Nobody has been asked to pay. 1 in 5 is a hope; the pricing test asks 5 students this week.,5%,0.0465755395683453,,,,,,,,
-"PRICE: what one paying customer pays per month, GEL",1.99,decided,"Deadline reminder for students, 1.99 GEL a month. Nobody has paid it.",,,,,,,,,,
-"Cost to serve one paying customer per month, GEL",0.33,guessed,"Hosting 0 GEL on free plans (Neon, PostHog checked 11 Dec); about 2 minutes of our time per customer per month to send the reminder by hand at 10 GEL an hour. Not measured.",1,0.111107913669065,,,,,,,,
-LEAVE: share of paying customers who leave each month,25%,guessed,"A student needs reminders while choosing a course: about one semester (4 months). Nobody has paid, so nothing is observed.",50%,0.0931510791366907,,,,,,,,
+PAY: share of active users who pay,20%,guessed,Nobody has been asked to pay. 1 in 5 is a hope; the pricing test asks 5 students this week.,5%,0.0185179856115108,,,,,,,,
+"PRICE: what one paying customer pays per month, GEL",0.99,decided,"Deadline reminder for students, 0.99 GEL a month (NTS changed it from 1.99 on 11 Dec, before any ask). Nobody has paid it.",,,,,,,,,,
+"Cost to serve one paying customer per month, GEL",0.33,guessed,"Hosting 0 GEL on free plans (Neon, PostHog checked 11 Dec); about 2 minutes of our time per customer per month to send the reminder by hand at 10 GEL an hour. Not measured.",1,-0.00112230215827338,,,,,,,,
+LEAVE: share of paying customers who leave each month,25%,guessed,"A student needs reminders while choosing a course: about one semester (4 months). Nobody has paid, so nothing is observed.",50%,0.0370359712230216,,,,,,,,
 ,,,,,,,,,,,,,
 One customer,,,,,,,,,,,,,
-"Margin per customer per month, GEL (price minus cost to serve)",1.66,,,,,,,,,,,,
+"Margin per customer per month, GEL (price minus cost to serve)",0.66,,,,,,,,,,,,
 Average months a customer stays (1 divided by LEAVE),4,,,,,,,,,,,,
-"Lifetime value, GEL (margin x months)",6.64,,,,,,,,,,,,
+"Lifetime value, GEL (margin x months)",2.64,,,,,,,,,,,,
 "Cost to get one paying customer, GEL (CAC)",35.6410256410256,,,,,,,,,,,,
-LTV to CAC,0.186302158273381,,,,,,,,,,,,
-Payback: months until a customer repays what they cost,21.4704973741118,,,,,,,,,,,,
+LTV to CAC,0.0740719424460432,,,,,,,,,,,,
+Payback: months until a customer repays what they cost,54.001554001554,,,,,,,,,,,,
 ,,,,,,,,,,,,,
 Kill assumption,,,,,,,,,,,,,
-The business fails if:,students who use our list will not pay 1.99 GEL a month for a reminder before a course closes,,,,,,,,,,,,
-We will know by:,"Fri 18 Dec 2026: the pricing test, dates given by our 5 named students",,,,,,,,,,,,
+The business fails if:,serving one paying student costs us more than the 0.99 GEL they pay: more than about 6 minutes of our time a month to send their reminders by hand,,,,,,,,,,,,
+We will know by:,"Sun 3 Jan 2027: NTS times each reminder sent by hand, 3 days before the Caritas courses close on 6 Jan",,,,,,,,,,,,
 Who finds out (initials):,NTS,,,,,,,,,,,,
 ,,,,,,,,,,,,,
 Month,1,2,3,4,5,6,7,8,9,10,11,12,Year
@@ -30,10 +30,10 @@ PAY: new paying customers,1.404,1.404,1.404,1.404,1.404,1.404,1.404,1.404,1.404,
 Paying customers at the start of the month,0,1.404,2.457,3.24675,3.8390625,4.283296875,4.61647265625,4.8663544921875,5.05376586914063,5.19432440185547,5.2997433013916,5.3788074760437,
 LEAVE: customers who leave,0,0.351,0.61425,0.8116875,0.959765625,1.07082421875,1.1541181640625,1.21658862304688,1.26344146728516,1.29858110046387,1.3249358253479,1.34470186901093,11.4098943929672
 Paying customers at the end of the month,1.404,2.457,3.24675,3.8390625,4.283296875,4.61647265625,4.8663544921875,5.05376586914063,5.19432440185547,5.2997433013916,5.3788074760437,5.43810560703278,
-"PRICE: revenue, GEL",2.79396,4.88943,6.4610325,7.639734375,8.52376078125,9.1867805859375,9.68404543945313,10.0569940795898,10.3367055596924,10.5464891697693,10.703826877327,10.8218301579952,101.644589526014
+"PRICE: revenue, GEL",1.38996,2.43243,3.2142825,3.800671875,4.24046390625,4.5703079296875,4.81769094726563,5.00322821044922,5.14238115783691,5.24674586837769,5.32501940128327,5.38372455096245,50.5669063471127
 "Cost to serve, GEL",0.46332,0.81081,1.0714275,1.266890625,1.41348796875,1.5234359765625,1.60589698242188,1.66774273681641,1.7141270526123,1.74891528945923,1.77500646709442,1.79457485032082,16.8556354490376
 "Spent on reaching people, GEL",50.04,50.04,50.04,50.04,50.04,50.04,50.04,50.04,50.04,50.04,50.04,50.04,600.48
-"Net for the month, GEL",-47.70936,-45.96138,-44.650395,-43.66715625,-42.9297271875,-42.376655390625,-41.9618515429687,-41.6507486572266,-41.4174214929199,-41.2424261196899,-41.1111795897675,-41.0127446923256,-515.691045923023
-"Running total, GEL",-47.70936,-93.67074,-138.321135,-181.98829125,-224.9180184375,-267.294673828125,-309.256525371094,-350.90727402832,-392.32469552124,-433.56712164093,-474.678301230698,-515.691045923023,
+"Net for the month, GEL",-49.11336,-48.41838,-47.897145,-47.50621875,-47.2130240625,-46.993128046875,-46.8282060351563,-46.7045145263672,-46.6117458947754,-46.5421694210815,-46.4899870658112,-46.4508502993584,-566.768729101925
+"Running total, GEL",-49.11336,-97.53174,-145.428885,-192.93510375,-240.1481278125,-287.141255859375,-333.969461894531,-380.673976420898,-427.285722315674,-473.827891736755,-520.317878802567,-566.768729101925,
 ,,,,,,,,,,,,,
 "Reading it: the Running total row is cash plus your own hours at the rate you chose. If it never turns upward, find the input that would change that.",,,,,,,,,,,,,
