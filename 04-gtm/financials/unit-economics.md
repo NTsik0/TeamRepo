@@ -76,7 +76,7 @@ The base case is still under 1 to 1: on these numbers we lose about 6 GEL on eve
 | Cost to serve, 0.33 GEL | It is a guess. We find out by timing every reminder we send by hand, starting with the Caritas reminders on 3 Jan. |
 
 Default alive or default dead, on today's costs and today's revenue: dead. Revenue is 0 GEL. We are alive in cash only because Neon, PostHog and Vercel are free and our time is unpaid; at 50 GEL of our time a month to reach 18 people, the model's running total is 466 GEL down after twelve months and never turns upward.
-The question we could not answer in the lab: [written after the investor round, with who will find the answer]
+The question we could not answer in the lab: why would a student pay when they can check the provider's site for free, or use AI to send them a notification? NTS and GTS will find the answer.
 
 ## 7. One salary
 
