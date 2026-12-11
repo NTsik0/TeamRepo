@@ -183,3 +183,15 @@ body {
   color: var(--text);
   border: 1px solid var(--line);
 }
+
+.consent {
+  margin-top: 32px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.consent a {
+  color: inherit;
+  text-decoration: underline;
+}
