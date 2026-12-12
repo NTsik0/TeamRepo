@@ -47,3 +47,15 @@ Same prompt every week: Where did you apply this pattern this week, where did yo
 **Agency beyond my lane:** I wrote the synthesis, problem statement, competitive landscape and prototype plan from the logs (`01-discovery/synthesis/`, `02-design/prototype-plan.md`).
 
 **What I hacked together:** I rebuilt the interview form with mostly closed questions and only three open ones, so a 10-minute interview still gives three exact quotes (`docs/create-interview-form-v2.gs`). Logs: `01-discovery/interview-logs/01-student-kutaisi.md` to `07-student-kutaisi.md`.
+
+## Week 11 · The model and the investor lens (7 to 13 Dec)
+
+**What happened:** On Monday 7 December Experiment 1 started: GTS put the two Caritas courses live at 22:34, after I gave him Neon access. On Friday 11 December, in Lab 10, we counted our first customer: 18 people reached and 7 who opened a sign-up page, from PostHog and Neon. About 5 hours of our time at 10 GEL an hour and 0 GEL cash means 7.14 GEL per active user. At 17:26 I asked five students on Instagram for the date they would pay 0.99 GEL a month for a reminder before a course closes. Four gave a date (Temuri 11 Dec, Anushki 15 to 17 Dec, BeKa 17 Dec, Leo 17 Dec). Nino-CS said not now, because she is on a course. Even with 4 of 5, one paying student costs 8.91 GEL to find and brings in 2.64 GEL, so LTV to CAC is 0.30 to 1. Files: `04-gtm/financials/unit-economics.md`, `04-gtm/pricing-test.md`, the 12-month model linked in the README.
+
+**Agency beyond my lane:** I decided not to take the students' money and told the four the same evening that it was a price test, so they will not be charged and still get the reminders free. I merged GTS's Experiment 1 run log (PR #8) and added his test PC to the Team devices cohort, so our counts stop including him. For Milestone 2 I put the consent line from our privacy notice on the live page and added the `closes_at_source` property our SLO promised.
+
+**What I hacked together:** I changed the price from 1.99 to 0.99 GEL and fixed the Georgian wording of the ask before I sent anything, and committed each change before the first message, so the test still counts.
+
+**Honest note:** I did not do pause 1 of the Week 10 recording before the lab, so section 1 of our unit economics has only one gut number. Our hours are my estimate, not a log. Much of the counting and writing this week was done with AI (see `docs/ai-usage-log.md`, Wk10 and Wk11). The four dates came from our warmest contacts, nobody paid, and no new person has visited the site since 4 December, so Experiment 1 will probably be too small to claim anything. The investor question we could not answer: why would a student pay when they can check the provider's site for free, or ask an AI to remind them?
+
+**DECISIONS.md lines I drove:** the Wk10 kill assumption line (cost to serve: if one student's reminders take more than about 6 minutes a month by hand, each one costs more than the 0.99 GEL they pay).
