@@ -48,7 +48,38 @@ Same prompt every week: Where did you apply this pattern this week, where did yo
 
 **What I hacked together:** I rebuilt the interview form with mostly closed questions and only three open ones, so a 10-minute interview still gives three exact quotes (`docs/create-interview-form-v2.gs`). Logs: `01-discovery/interview-logs/01-student-kutaisi.md` to `07-student-kutaisi.md`.
 
-## Week 11 · The model and the investor lens (7 to 13 Dec)
+## Week 8 · Read the data before you build
+
+*Written on 12 Dec 2026, from memory. I did not write this entry in the week it happened.*
+
+**Things that I remember:** This week was about reading the data before building anything new. First we write what we predicted, then we check what really happened, what surprised us and what we will change. We should guess the number before opening the dashboard, so we can't fool ourselves.
+The Sakhli example stayed in my head. They thought finding guests was the hard part, but guests were coming. The real problem was that hosts answered slowly, around 14 hours, and some requests got no answer at all. So before adding features, they need to ask the hosts why.
+An experiment should be something that can fail. We decide what success and failure look like before starting and don't change it later.
+Also, getting users is part of the product work. We can't just launch and wait, like the Color app did. Stripe founders went to people and installed it for them. Even if nobody used our product yet, that is still a result, and we need to see where people stopped.
+
+**In our project:** Before opening the dashboard we predicted 4 sign-up page opens from real people in the field week. The real number was 13, from 7 people, and Neon matched PostHog (13 = 13). Files: `03-build/analytics/break-readout.md`, `DECISIONS.md` Wk8 lines.
+
+## Week 9 · Test the AI feature before users do
+
+*Written on 12 Dec 2026, from memory. I did not write this entry in the week it happened.*
+
+**Things that I remember:** This week was about testing the AI feature before users do it. The Air Canada case stayed in my head. Their chatbot gave wrong information about a discount and the company had to pay, so we are responsible for what our AI says.
+There are three levels of authority: it drafts and a person approves, it answers with a source, or it acts alone. The more it does alone, the more accurate it must be, so it's better to start with drafts.
+To reduce wrong answers, we should give the model the facts it can use and let it say "I don't know". Users can also trick it with prompt injection, so its job should be narrow and the output should be checked in code.
+We don't expect 100 percent. We set a target and see how we measure it. Some mistakes are okay up to a limit, but some must never happen, like promising a price or inventing a policy.
+If it still fails too often, we can fix it, give it less authority or change direction.
+
+**In our project:** Our course drafter only drafts, and a person approves. The eval set has 21 cases with the right answer beside each. In run 1 the code checks passed 21 of 21, GTS and I agreed on 9 of 10, and the judge agreed with us on 10 of 10. Then we pivoted the roadmap: every closing date has to be honest before we add more courses. Files: `03-build/evals/eval-set.md`, `03-build/reliability/slo-sheet.md`, `07-legal/privacy-notice.md`, `DECISIONS.md` Wk9 line.
+
+## Week 10 · Money, and the bet that can kill us (7 to 13 Dec)
+
+**Things that I remember:** This week was about money and bets that can be proven wrong. A forecast is full of guesses, so we need to know which one can kill the business.
+Price is not enough, we have to look at margin, which is price minus the cost of serving a customer. MoviePass stayed in my head. A subscriber paid $9.95 a month, but three cinema visits cost about $27, so they lost money on that person.
+Our own hours are also a cost when we get users, even if we don't pay ourselves.
+To find the riskiest assumption, we put each guess at its worst realistic value. In the Sakhli example it was how long a host keeps paying, because if they stop after the season, the business doesn't work.
+Asking people in a survey or giving it for free doesn't tell us much about price. We should test it for real.
+And we shouldn't invent nice looking numbers like WeWork did, because then people stop trusting the real ones too.
+
 
 **What happened:** On Monday 7 December Experiment 1 started: GTS put the two Caritas courses live at 22:34, after I gave him Neon access. On Friday 11 December, in Lab 10, we counted our first customer: 18 people reached and 7 who opened a sign-up page, from PostHog and Neon. About 5 hours of our time at 10 GEL an hour and 0 GEL cash means 7.14 GEL per active user. At 17:26 I asked five students on Instagram for the date they would pay 0.99 GEL a month for a reminder before a course closes. Four gave a date (Temuri 11 Dec, Anushki 15 to 17 Dec, BeKa 17 Dec, Leo 17 Dec). Nino-CS said not now, because she is on a course. Even with 4 of 5, one paying student costs 8.91 GEL to find and brings in 2.64 GEL, so LTV to CAC is 0.30 to 1. Files: `04-gtm/financials/unit-economics.md`, `04-gtm/pricing-test.md`, the 12-month model linked in the README.
 
@@ -56,6 +87,6 @@ Same prompt every week: Where did you apply this pattern this week, where did yo
 
 **What I hacked together:** I changed the price from 1.99 to 0.99 GEL and fixed the Georgian wording of the ask before I sent anything, and committed each change before the first message, so the test still counts.
 
-**Honest note:** I did not do pause 1 of the Week 10 recording before the lab, so section 1 of our unit economics has only one gut number. Our hours are my estimate, not a log. Much of the counting and writing this week was done with AI (see `docs/ai-usage-log.md`, Wk10 and Wk11). The four dates came from our warmest contacts, nobody paid, and no new person has visited the site since 4 December, so Experiment 1 will probably be too small to claim anything. The investor question we could not answer: why would a student pay when they can check the provider's site for free, or ask an AI to remind them?
+**Honest note:** I did not do pause 1 of the Week 10 recording before the lab, so section 1 of our unit economics has only one gut number. Our hours are my estimate, not a log. Much of the counting and writing this week was done with AI (see `docs/ai-usage-log.md`, Wk10). The four dates came from our warmest contacts, nobody paid, and no new person has visited the site since 4 December, so Experiment 1 will probably be too small to claim anything. The investor question we could not answer: why would a student pay when they can check the provider's site for free, or ask an AI to remind them?
 
 **DECISIONS.md lines I drove:** the Wk10 kill assumption line (cost to serve: if one student's reminders take more than about 6 minutes a month by hand, each one costs more than the 0.99 GEL they pay).
