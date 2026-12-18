@@ -10,7 +10,7 @@
 | Live product | https://team-repo-whfx.vercel.app |
 | Analytics dashboard (PostHog) | https://us.posthog.com/shared/zANPl17hWYIWHzR_sP2TmomlglNxRA (north star `student_opens_signup_page`, last 30 days; events live since 8 November) |
 | 12-month model | [Google Sheet](https://docs.google.com/spreadsheets/d/1FgyclTjqJoigKb_9Qj6iswaNOyh0UDnvYTjYHNiob7U/edit?usp=sharing) (CSV export: `04-gtm/financials/model-12-month.csv`) |
-| Pitch deck | coming Week 13 |
+| Pitch deck | [Google Slides, v1](https://docs.google.com/presentation/d/1TAfyAXkZvqry-rxecozyzThYie4ReyhG5eY_4L8RQtQ/edit?usp=sharing) (PDF: `05-fundraising/pitch-deck-v1.pdf`) |
 | One-pager | coming Week 15 |
 
 See DECISIONS.md for every product decision and the evidence behind it.
