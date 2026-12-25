@@ -36,13 +36,13 @@ Chosen hook, and why this one: number 1. It is a student's own words (log 05), i
 | 30 to 40 | The result, in their words or one number | A student's reply on a plain background | "Yes, I started; so far I like it." (a field-week tester, 4 Dec) | Music lifts |
 | 40 to 45 | Name, one line, where to find it | The name and the link | "Make Sense? Free courses, open now." and the link | Music ends on the name |
 
-Read it aloud with a timer. Actual length: [to time on the first read-through].
+Read it aloud with a timer. Actual length: 47.8 seconds (final cut, 26 Dec).
 
 ## 5. Shot list
 
 | Shot | Beat | What is in the frame | Where | Who appears | Source: phone, screen recording, or AI-generated | Seconds |
 |---|---|---|---|---|---|---|
-| 1 | Hook | A plain page we make ourselves with the words "Registration date expired yesterday", no provider name or logo | NTS's phone | Nobody | Screen recording | 3 |
+| 1 | Hook | A plain page we made ourselves: an invented "IT Academy" course page marked "Ended yesterday" (not a real provider, and its rating and reviews are invented as part of the page) | NTS's phone | Nobody | Screen recording | 3 |
 | 2 | Person | Hands scrolling a test group chat with one message from a teammate, no real names | NTS's room | NTS, hands only | Phone | 9 |
 | 3 | Moment | The live list, a Caritas course card, the tap on "Go to sign-up", the sign-up page | NTS's phone, which must be in our Team devices cohort so the dashboard stays clean | Nobody | Screen recording | 18 |
 | 4 | Result | The quote on a plain background | A 1080×1920 text card, made 25 Dec | Nobody | Text card made with AI help from this sheet's words, checked by NTS | 10 |
@@ -54,40 +54,40 @@ No AI-generated footage. Shots 1 to 3 are filmed by NTS; shots 4 and 5 are text 
 
 | Day | Shots | Location | Who films | Who appears | What to bring | If it fails |
 |---|---|---|---|---|---|---|
-| Sat 19 Dec | 1, 3 | NTS's phone | NTS | Nobody | The live link, phone on Do Not Disturb | Record again; each take is under a minute |
-| Sat 19 Dec | 2 | NTS's room | NTS | NTS, hands only | A second phone to send the test message | Use GTS's hands on Sunday |
+| Done by 26 Dec | 1, 3 | NTS's phone | NTS | Nobody | The live link, phone on Do Not Disturb | Record again; each take is under a minute |
+| Done by 26 Dec | 2 | NTS's room | NTS | NTS, hands only | A second phone to send the test message | Use GTS's hands on Sunday |
 | Done 25 Dec | 4, 5 | Text cards, no filming | NTS | Nobody | Leo's written OK to quote him: received | Not needed: Leo agreed |
 
 ## 7. Tools and cost
 
-| Job | Tool | Free tier we are using, checked on [day] | Cost |
+| Job | Tool | Free tier we are using, checked on 26 Dec | Cost |
 |---|---|---|---|
 | Filming | NTS's phone camera | Free | 0 |
 | Screen recording | The phone's built-in recorder | Free | 0 |
 | Generated shot, if any | None | Not needed | 0 |
-| Editing and captions | [the editor GTS chooses, free version without a watermark: to check before editing] | [to check] | 0 |
-| Music | [a track from the editor's free library; licence for social posting to check] | [to check] | 0 |
+| Editing and captions | CapCut, edited by NTS | Free version; no watermark in the final cut | 0 |
+| Music | CapCut's built-in music library (drum tracks) | Free in CapCut; licence for posting on Instagram still to check | 0 |
 
 ## 8. Consent and honesty
 
 - [x] Every real person who appears has agreed in writing. Nobody appears on camera; Leo agreed in writing to be quoted. Where the message is kept (not in the repo): Leo's reply to NTS
 - [x] Anything acted out is a re-enactment, and is never presented as a customer. The group chat in shot 2 is a test chat between teammates.
 - [x] Every number shown is on our dashboard. We show no numbers.
-- [x] No names, phone numbers or addresses are visible in any frame. The quote is credited "a field-week tester", not by name.
+- [x] No names, phone numbers or addresses are visible in any frame. The quote is credited "a field-week tester", not by name. The Google account email on the sign-up form (16 to 24 s) and the contact names in the share sheet (26 to 31 s) are blurred.
 - [x] AI use is logged in `docs/ai-usage-log.md`.
 
 ## 9. Test before you post
 
 | Tester (code name) | Day | What they said it does | What we changed |
 |---|---|---|---|
-| [not yet: first stranger, after the rough cut] | | | |
-| [not yet: second stranger] | | | |
+| Stranger 1 | 26 Dec | "If you missed a course, there is some website where the courses are all together so you don't miss it" | Nothing: they got the point |
+| Stranger 2 | 26 Dec | "There was a missed course page, and now I see a website of courses that are active and you can sign up straight away or share" | Nothing: they got the point |
 
 ## 10. Owners and dates
 
 | Step | Owner | Done by |
 |---|---|---|
 | Script and shot list final | NTS | Lab 12 |
-| Filming finished | NTS | Sun 20 Dec |
-| Rough cut, tested on two strangers | GTS | Week 13 |
-| Final cut, captions, link in README | GTS | Week 15, with the final project |
+| Filming finished | NTS | Done by 26 Dec |
+| Rough cut, tested on two strangers | NTS | Done 26 Dec |
+| Final cut, link in README | NTS | Cut done 26 Dec; posted link in README after posting; handed in Week 15 with the final project |
