@@ -45,10 +45,10 @@ Read it aloud with a timer. Actual length: [to time on the first read-through].
 | 1 | Hook | A plain page we make ourselves with the words "Registration date expired yesterday", no provider name or logo | NTS's phone | Nobody | Screen recording | 3 |
 | 2 | Person | Hands scrolling a test group chat with one message from a teammate, no real names | NTS's room | NTS, hands only | Phone | 9 |
 | 3 | Moment | The live list, a Caritas course card, the tap on "Go to sign-up", the sign-up page | NTS's phone, which must be in our Team devices cohort so the dashboard stays clean | Nobody | Screen recording | 18 |
-| 4 | Result | The quote on a plain background | Made in the editor | Nobody | Editor | 10 |
-| 5 | Name | Name and link | Made in the editor | Nobody | Editor | 5 |
+| 4 | Result | The quote on a plain background | A 1080×1920 text card, made 25 Dec | Nobody | Text card made with AI help from this sheet's words, checked by NTS | 10 |
+| 5 | Name | Name and link | A 1080×1920 text card, made 25 Dec | Nobody | Text card made with AI help from this sheet's words, checked by NTS | 5 |
 
-No AI-generated shot. We can film everything.
+No AI-generated footage. Shots 1 to 3 are filmed by NTS; shots 4 and 5 are text cards only (see `docs/ai-usage-log.md`, Wk11).
 
 ## 6. Shooting schedule
 
@@ -56,7 +56,7 @@ No AI-generated shot. We can film everything.
 |---|---|---|---|---|---|---|
 | Sat 19 Dec | 1, 3 | NTS's phone | NTS | Nobody | The live link, phone on Do Not Disturb | Record again; each take is under a minute |
 | Sat 19 Dec | 2 | NTS's room | NTS | NTS, hands only | A second phone to send the test message | Use GTS's hands on Sunday |
-| Sun 20 Dec | 4, 5 | GTS's laptop | GTS | Nobody | Leo's written OK to quote him | No OK from Leo: use the log 03 line instead, with Nino-CS's OK |
+| Done 25 Dec | 4, 5 | Text cards, no filming | NTS | Nobody | Leo's written OK to quote him: received | Not needed: Leo agreed |
 
 ## 7. Tools and cost
 
@@ -70,11 +70,11 @@ No AI-generated shot. We can film everything.
 
 ## 8. Consent and honesty
 
-- [ ] Every real person who appears has agreed in writing. Where the message is kept (not in the repo): [Leo's Instagram reply to NTS, if he agrees to be quoted]
+- [x] Every real person who appears has agreed in writing. Nobody appears on camera; Leo agreed in writing to be quoted. Where the message is kept (not in the repo): Leo's reply to NTS
 - [x] Anything acted out is a re-enactment, and is never presented as a customer. The group chat in shot 2 is a test chat between teammates.
 - [x] Every number shown is on our dashboard. We show no numbers.
 - [x] No names, phone numbers or addresses are visible in any frame. The quote is credited "a field-week tester", not by name.
-- [ ] AI use is logged in `docs/ai-usage-log.md`.
+- [x] AI use is logged in `docs/ai-usage-log.md`.
 
 ## 9. Test before you post
 
