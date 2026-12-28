@@ -98,7 +98,7 @@ export function CourseList({ courses, source }: { courses: OpenCourse[]; source:
   // Step 4: share with a friend. Fires only after the share or copy succeeded.
   async function share(course: OpenCourse) {
     const url = `${window.location.origin}/?src=friend`;
-    const text = `${course.title} (${course.provider}) is free and registration is open: ${closesText(course.days_until_close, course.closes_at).toLowerCase()}.`;
+    const text = `${course.title} (${course.provider}) is free and registration is open: ${course.closes_at_source === "provider" ? closesText(course.days_until_close, course.closes_at) + " (quoted from " + course.provider + ")" : "no published deadline"}.`;
     let channel: "share_sheet" | "copy_link" | null = null;
 
     if (navigator.share) {
@@ -134,7 +134,8 @@ export function CourseList({ courses, source }: { courses: OpenCourse[]; source:
     <ul className="list">
       {courses.map((c) => {
         const isOpen = openId === c.id;
-        const urgent = c.days_until_close <= 2;
+        const published = c.closes_at_source === "provider";
+        const urgent = published && c.days_until_close <= 2;
         return (
           <li key={c.id} className={`course${isOpen ? " open" : ""}`}>
             <button className="row" onClick={() => toggle(c)} aria-expanded={isOpen}>
@@ -143,7 +144,10 @@ export function CourseList({ courses, source }: { courses: OpenCourse[]; source:
                 {newIds.has(c.id) && <span className="badge">New</span>}
               </span>
               <span className="title">{c.title}</span>
-              <span className={`closes${urgent ? " urgent" : ""}`}>{closesText(c.days_until_close, c.closes_at)}</span>
+              <span className={`closes${urgent ? " urgent" : ""}`}>{published ? closesText(c.days_until_close, c.closes_at) : "no published deadline"}</span>
+              {published && (
+                <span className="closes">quoted from {c.provider}</span>
+              )}
             </button>
 
             {isOpen && (
@@ -162,8 +166,8 @@ export function CourseList({ courses, source }: { courses: OpenCourse[]; source:
                     <dd>{c.has_certificate ? "Yes" : "No"}</dd>
                   </div>
                   <div>
-                    <dt>Registration closes</dt>
-                    <dd>{formatDate(c.closes_at)}</dd>
+                    <dt>Registration deadline</dt>
+                    <dd>{published ? formatDate(c.closes_at) : "no published deadline"}</dd>
                   </div>
                 </dl>
                 <a className="go" href={`/go/${c.id}${studentId ? `?sid=${studentId}` : ""}`}>
