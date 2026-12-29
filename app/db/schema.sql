@@ -18,6 +18,10 @@ create table if not exists courses (
 -- alter table courses add column closes_at_source text not null default 'estimate' check (closes_at_source in ('provider', 'estimate'));
 -- update courses set closes_at_source = 'provider' where id in (5, 6); -- Caritas form: "განცხადების მიღება დასრულდება 2027 წლის 6 იანვარს." (eval case 18)
 
+-- Changed on the live database on 29 Dec 2026: EPAM's page for Modern SAP Development (https://campus.epam.com/en/training/5290,
+-- copy of 23 Dec) says "Registration closed", so course 4 no longer shows. Its old closes_at (2027-01-31) was our estimate.
+-- update courses set closes_at = date '2026-12-22' where id = 4; -- still 'estimate': we only know it was closed by 23 Dec
+
 create table if not exists signup_clicks (
   id          serial primary key,
   course_id   int         not null references courses(id),
