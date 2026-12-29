@@ -46,4 +46,17 @@ One line each day it runs: what happened, and any case that did not follow the p
 
 ## Result (filled in when it ends, not before)
 
-Not yet.
+**Stopped on 26 Dec 2026. No claim.**
+
+| Window (after the courses went live, 7 Dec 22:34 Tbilisi) | New real people who opened the list | Of them, opened a sign-up page |
+|---|---|---|
+| 7 to 13 Dec (the planned 7 days) | 0 | 0 |
+| 14 to 20 Dec (the 7 more days the rule asks for) | 0 | 0 |
+
+Read in PostHog on 25 Dec with the internal filter on (Team devices cohort excluded). The only activity in those two weeks was team testing: `367f47e7…` on 7 Dec (team test, excluded by hand, see the run log) and `daae8b79…` on 13 Dec (team device).
+
+Against the decision rule: fewer than 10 new visitors in 7 days, so "run 7 more days and claim nothing". We did, and the extra week also had 0. The hypothesis is neither supported nor rejected.
+
+Why: the experiment changed the courses but sent nobody new to see them. As planned, we posted the link nowhere new, and no new messages went out after 4 Dec, so the list had no new visitors to test on. Also, GTS added the courses on day 3, not day 1, and did not do the daily course check after that (run log).
+
+What we keep: the 2 Caritas courses stay on the list (they close on 6 Jan). What we would do differently: run the next test only together with a planned way to bring at least 10 new people in, such as the launch video (`05-fundraising/launch-video.md`).
