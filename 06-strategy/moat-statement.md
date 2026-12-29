@@ -12,7 +12,7 @@
 | 2 | `03-build/evals/results/run-1.md` | Deadline not invented: 21 of 21. Link not invented: 21 of 21 |
 | 3 | `03-build/evals/eval-set.md`, grading section; `DECISIONS.md`, Wk9 line | NTS and GTS agreed on 9 of 10 outputs graded by hand, and the judge agreed with us on 10 of 10. The drafter stays draft-only: a teammate checks every row before it goes live |
 
-Label: claim. What it does not cover yet: students cannot see where a date came from. On the live list, 2 of 5 closing dates are quoted from the provider (Caritas) and 3 are our estimates (`app/db/schema.sql`, `closes_at_source`).
+Label: claim. Since 29 Dec (PR #28) students can see where a date came from: each course on the live list shows "quoted from [provider]" or "no published deadline" (`app/app/course-list.tsx`, `closes_at_source` in `app/db/schema.sql`). What it does not cover yet: that students rely on those dates.
 
 ## Claim 2
 
@@ -31,7 +31,7 @@ Label: hypothesis. The three pieces exist, but the last two are one day each and
 | Hypothesis | What we would need to see | Who looks | By when |
 |---|---|---|---|
 | Our link spreads friend to friend | In one week, at least 5 new visitors arriving through a link a student shared, not one we sent | NTS | Week 14 |
-| Students rely on our dates (the part claim 1 does not cover) | Every course on the list shows "quoted from [provider]" or "no published deadline", as the Wk9 line says | GTS | Lab 12 |
+| Students rely on our dates (the part claim 1 does not cover) | Step 1 done 29 Dec: every course on the list shows "quoted from [provider]" or "no published deadline", as the Wk9 line says (PR #28). Step 2: at least 3 students who open a sign-up page say they trusted the date because it was quoted | GTS | Lab 12 |
 
 ## The question a judge will ask
 
