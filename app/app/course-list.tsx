@@ -98,7 +98,7 @@ export function CourseList({ courses, source }: { courses: OpenCourse[]; source:
   // Step 4: share with a friend. Fires only after the share or copy succeeded.
   async function share(course: OpenCourse) {
     const url = `${window.location.origin}/?src=friend`;
-    const text = `${course.title} (${course.provider}) is free and registration is open: ${course.closes_at_source === "provider" ? closesText(course.days_until_close, course.closes_at) + " (quoted from " + course.provider + ")" : "no published deadline"}.`;
+    const text = `${course.title} (${course.provider}) is free and registration is open: ${course.closes_at_source === "provider" ? closesText(course.days_until_close, course.closes_at).toLowerCase() + " (quoted from " + course.provider + ")" : "no published deadline"}.`;
     let channel: "share_sheet" | "copy_link" | null = null;
 
     if (navigator.share) {
