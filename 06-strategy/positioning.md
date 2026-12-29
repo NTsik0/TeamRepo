@@ -27,4 +27,4 @@
 
 ## 4. Who agreed
 
-Proposed by NTS on 18 Dec. GTS: [replied "that is what we are building", or what he disagreed with and what we changed].
+Proposed by NTS on 18 Dec. GTS agreed with the sentence and all three refusals, unchanged (his message to NTS, 29 Dec). Nothing changed.
