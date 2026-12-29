@@ -12,7 +12,7 @@
 
 ## 2. The sentence
 
-> For KIU students who take free outside courses and fear hearing about one a day late, Make Sense? is a list of free courses open for registration right now that shows how many days are left to sign up. Unlike a friend who forwards the link, it is there before registration closes. We are not a paid-course store, a catalogue of every course online, or a tool for working adults.
+> For KIU students who take free outside courses and fear hearing about one a day late, Make Sense? is a list of free courses open for registration right now that shows how many days are left to sign up, quoted from the provider, or says when the provider has published no deadline. Unlike a friend who forwards the link, it is there before registration closes. We are not a paid-course store, a catalogue of every course online, or a tool for working adults.
 
 ## 3. Where each part comes from
 
@@ -21,10 +21,12 @@
 | For | KIU students who take free outside courses | `00-foundation/icp.md`; `01-discovery/problem-statement.md`, sentence 1 |
 | Who | fear hearing about one a day late | Log 03: "it was a day late so I missed an oportunity"; problem statement, sentence 5 |
 | Category | a list of free courses open for registration right now | `03-build/mvp-boundary.md`, journey step 1 |
-| That | shows how many days are left to sign up | The "closes in N days" line on every card, `03-build/mvp-boundary.md`, step 2; live at https://team-repo-whfx.vercel.app |
+| That | shows how many days are left to sign up, quoted from the provider, or says when the provider has published no deadline | The "closes in N days" line plus "quoted from [provider]" on cards with a provider date, and "no published deadline" on the rest (`app/app/course-list.tsx`, PR #28, live 29 Dec); `03-build/mvp-boundary.md`, step 2; `DECISIONS.md`, Wk9 line; live at https://team-repo-whfx.vercel.app |
 | Unlike | a friend who forwards the link | `06-strategy/competitive-analysis.md`, first column |
 | We are not | a paid-course store, a catalogue of every course online, a tool for working adults | section 1 |
 
 ## 4. Who agreed
 
-Proposed by NTS on 18 Dec. GTS agreed with the sentence and all three refusals, unchanged (his message to NTS, 29 Dec). Nothing changed.
+Proposed by NTS on 18 Dec. GTS agreed with the sentence and all three refusals, unchanged (his message to NTS, 29 Dec).
+
+29 Dec, after PR #28 went live: the list now shows a countdown only for dates quoted from the provider, so NTS reworded the "That" part to match (the old words were "shows how many days are left to sign up"). GTS to confirm the new wording.
